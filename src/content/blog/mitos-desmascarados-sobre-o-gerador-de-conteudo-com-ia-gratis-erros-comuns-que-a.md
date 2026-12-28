@@ -2,7 +2,7 @@
 title: "Mitos desmascarados sobre o Gerador de Conteúdo Com IA Grátis erros comuns que afetam infoprodutores"
 description: "Mitos desmascarados sobre o Gerador de Conteúdo Com IA Grátis erros comuns que afetam infoprodutores"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-desmascarados-sobre-o-gerador-de-conteudo-com-ia-gratis-erros-comuns-que-a.jpg"
+heroImage: "https://images.pexels.com/photos/20457109/pexels-photo-20457109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradoresDeConteudoIA"
   - "Infoprodutores"

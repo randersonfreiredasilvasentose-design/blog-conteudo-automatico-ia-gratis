@@ -2,7 +2,7 @@
 title: "Monitorando a qualidade: Como caçar o Gerador de Conteúdo Com IA Grátis erros comuns no seu fluxo"
 description: "Monitorando a qualidade: Como caçar o Gerador de Conteúdo Com IA Grátis erros comuns no seu fluxo"
 pubDate: "2026-12-28"
-heroImage: "/images/monitorando-a-qualidade-como-cacar-o-gerador-de-conteudo-com-ia-gratis-erros-com.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "monitorando"
   - "qualidade"

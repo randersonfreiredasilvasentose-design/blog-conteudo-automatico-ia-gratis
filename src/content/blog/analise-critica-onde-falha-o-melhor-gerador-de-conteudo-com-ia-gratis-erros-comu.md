@@ -2,7 +2,7 @@
 title: "Análise crítica: Onde falha o melhor Gerador de Conteúdo Com IA Grátis erros comuns do mercado"
 description: "Análise crítica: Onde falha o melhor Gerador de Conteúdo Com IA Grátis erros comuns do mercado"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-critica-onde-falha-o-melhor-gerador-de-conteudo-com-ia-gratis-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/7596913/pexels-photo-7596913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador gratuito de IA"
   - "melhor gerador gratuito de texto"

@@ -2,7 +2,7 @@
 title: "Qual o impacto real do Gerador de Conteúdo Com IA Grátis erros comuns na sua estratégia digital?"
 description: "Descubra os impactos reais do uso gratuito e pago de geradores de conteúdo com IA para sua estratégia digital. Evite erros comuns e potencialize seus resultados."
 pubDate: "2026-12-28"
-heroImage: "/images/qual-o-impacto-real-do-gerador-de-conteudo-com-ia-gratis-erros-comuns-na-sua-est.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "inteligência artificial"

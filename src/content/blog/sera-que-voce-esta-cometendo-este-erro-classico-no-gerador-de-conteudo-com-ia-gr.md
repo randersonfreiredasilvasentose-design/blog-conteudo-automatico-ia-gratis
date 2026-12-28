@@ -2,7 +2,7 @@
 title: "Será que você está cometendo este erro clássico no Gerador de Conteúdo Com IA Grátis erros comuns?"
 description: "Será que você está cometendo este erro clássico no Gerador de Conteúdo Com IA Grátis erros comuns?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-voce-esta-cometendo-este-erro-classico-no-gerador-de-conteudo-com-ia-gr.jpg"
+heroImage: "https://images.pexels.com/photos/41389971/pexels-photo-41389971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "marketing-digital"

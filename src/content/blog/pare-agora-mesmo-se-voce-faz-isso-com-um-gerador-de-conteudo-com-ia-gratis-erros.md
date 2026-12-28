@@ -2,7 +2,7 @@
 title: "Pare agora mesmo se você faz isso com um Gerador de Conteúdo Com IA Grátis erros comuns"
 description: "Pare agora mesmo se você faz isso com um Gerador de Conteúdo Com IA Grátis erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/pare-agora-mesmo-se-voce-faz-isso-com-um-gerador-de-conteudo-com-ia-gratis-erros.jpg"
+heroImage: "https://images.pexels.com/photos/1888015/pexels-photo-1888015.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "otimizacao-de-seo"

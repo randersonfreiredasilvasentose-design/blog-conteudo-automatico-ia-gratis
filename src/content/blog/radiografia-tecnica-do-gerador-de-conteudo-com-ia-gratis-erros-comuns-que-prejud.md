@@ -2,7 +2,7 @@
 title: "Radiografia técnica do Gerador de Conteúdo Com IA Grátis erros comuns que prejudicam conversões"
 description: "Descubra os erros comuns ao usar geradores de conteúdo gratuito baseados em IA e como eles afetam suas conversões. Aprenda a maximizar o uso dessas ferramentas para melhorar seus resultados."
 pubDate: "2026-12-28"
-heroImage: "/images/radiografia-tecnica-do-gerador-de-conteudo-com-ia-gratis-erros-comuns-que-prejud.jpg"
+heroImage: "https://images.pexels.com/photos/8395815/pexels-photo-8395815.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "gerador de conteúdo gratuito"

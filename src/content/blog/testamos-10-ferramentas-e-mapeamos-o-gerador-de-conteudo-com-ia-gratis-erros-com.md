@@ -2,7 +2,7 @@
 title: "Testamos 10 ferramentas e mapeamos o Gerador de Conteúdo Com IA Grátis erros comuns mais frequentes"
 description: "Testamos 10 ferramentas e mapeamos o Gerador de Conteúdo Com IA Grátis erros comuns mais frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/testamos-10-ferramentas-e-mapeamos-o-gerador-de-conteudo-com-ia-gratis-erros-com.jpg"
+heroImage: "https://images.pexels.com/photos/16094046/pexels-photo-16094046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inteligência artificial"
   - "geração automática de texto"

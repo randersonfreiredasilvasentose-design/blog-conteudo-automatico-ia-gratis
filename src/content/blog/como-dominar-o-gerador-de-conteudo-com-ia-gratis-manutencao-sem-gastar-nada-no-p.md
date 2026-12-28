@@ -2,7 +2,7 @@
 title: "Como dominar o Gerador de Conteúdo Com IA Grátis manutenção sem gastar nada no processo"
 description: "Como dominar o Gerador de Conteúdo Com IA Grátis manutenção sem gastar nada no processo"
 pubDate: "2026-12-28"
-heroImage: "/images/como-dominar-o-gerador-de-conteudo-com-ia-gratis-manutencao-sem-gastar-nada-no-p.jpg"
+heroImage: "https://images.pexels.com/photos/9242277/pexels-photo-9242277.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

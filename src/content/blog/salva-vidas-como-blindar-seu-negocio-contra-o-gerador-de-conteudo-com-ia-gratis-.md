@@ -2,7 +2,7 @@
 title: "Salva-vidas: Como blindar seu negócio contra o Gerador de Conteúdo Com IA Grátis erros comuns"
 description: "Salva-vidas: Como blindar seu negócio contra o Gerador de Conteúdo Com IA Grátis erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/salva-vidas-como-blindar-seu-negocio-contra-o-gerador-de-conteudo-com-ia-gratis-.jpg"
+heroImage: "https://images.pexels.com/photos/3932743/pexels-photo-3932743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "salva-vidas negócios"

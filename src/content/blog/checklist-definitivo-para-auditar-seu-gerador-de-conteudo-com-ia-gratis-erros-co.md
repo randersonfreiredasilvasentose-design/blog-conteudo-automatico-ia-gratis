@@ -2,7 +2,7 @@
 title: "Checklist definitivo para auditar seu Gerador de Conteúdo Com IA Grátis erros comuns"
 description: "Checklist definitivo para auditar seu Gerador de Conteúdo Com IA Grátis erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-definitivo-para-auditar-seu-gerador-de-conteudo-com-ia-gratis-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "GeradorDeConteúdoIAGratis"

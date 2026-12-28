@@ -2,7 +2,7 @@
 title: "Cuidado: O perigo oculto por trás de um Gerador de Conteúdo Com IA Grátis erros comuns"
 description: "Cuidado: O perigo oculto por trás de um Gerador de Conteúdo Com IA Grátis erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-o-perigo-oculto-por-tras-de-um-gerador-de-conteudo-com-ia-gratis-erros-c.jpg"
+heroImage: "https://images.pexels.com/photos/41390017/pexels-photo-41390017.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

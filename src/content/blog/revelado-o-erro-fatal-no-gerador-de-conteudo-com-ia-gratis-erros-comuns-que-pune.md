@@ -2,7 +2,7 @@
 title: "Revelado: O erro fatal no Gerador de Conteúdo Com IA Grátis erros comuns que pune seu site"
 description: "Revelado: O erro fatal no Gerador de Conteúdo Com IA Grátis erros comuns que pune seu site"
 pubDate: "2026-12-28"
-heroImage: "/images/revelado-o-erro-fatal-no-gerador-de-conteudo-com-ia-gratis-erros-comuns-que-pune.jpg"
+heroImage: "https://images.pexels.com/photos/41390014/pexels-photo-41390014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "inteligência artificial"

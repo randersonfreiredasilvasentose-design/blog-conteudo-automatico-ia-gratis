@@ -2,7 +2,7 @@
 title: "Como consertar em minutos o Gerador de Conteúdo Com IA Grátis erros comuns que reduzem seus lucros"
 description: "Como consertar em minutos o Gerador de Conteúdo Com IA Grátis erros comuns que reduzem seus lucros"
 pubDate: "2026-12-28"
-heroImage: "/images/como-consertar-em-minutos-o-gerador-de-conteudo-com-ia-gratis-erros-comuns-que-r.jpg"
+heroImage: "https://images.pexels.com/photos/37108235/pexels-photo-37108235.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "otimizacao-seo"
