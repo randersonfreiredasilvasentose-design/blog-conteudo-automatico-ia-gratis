@@ -2,7 +2,7 @@
 title: "Transforme sua estratégia digital com este Gerador de Conteúdo Com IA Grátis guia de compra"
 description: "Transforme sua estratégia digital com este Gerador de Conteúdo Com IA Grátis guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-sua-estrategia-digital-com-este-gerador-de-conteudo-com-ia-gratis-gui.jpg"
+heroImage: "https://images.pexels.com/photos/15595051/pexels-photo-15595051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo_ia"
   - "marketing_digital"

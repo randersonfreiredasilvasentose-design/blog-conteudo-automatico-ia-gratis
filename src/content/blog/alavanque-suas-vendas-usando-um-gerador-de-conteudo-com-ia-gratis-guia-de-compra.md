@@ -2,7 +2,7 @@
 title: "Alavanque suas vendas usando um Gerador de Conteúdo Com IA Grátis guia de compra testado"
 description: "Descubra como um gerador de conteúdo com IA grátis pode elevar suas vendas e melhorar sua presença online. Conheça os melhores produtos do mercado neste guia completo."
 pubDate: "2026-12-28"
-heroImage: "/images/alavanque-suas-vendas-usando-um-gerador-de-conteudo-com-ia-gratis-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/8439069/pexels-photo-8439069.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA grátis"
   - "otimização SEO"

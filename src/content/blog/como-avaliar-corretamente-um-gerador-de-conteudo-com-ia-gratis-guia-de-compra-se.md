@@ -2,7 +2,7 @@
 title: "Como avaliar corretamente um Gerador de Conteúdo Com IA Grátis guia de compra sem cair em ciladas"
 description: "Descubra os segredos para escolher o melhor gerador de conteúdo com IA gratuitamente e sem cair em armadilhas. Neste guia completo, aprenda a avaliar as opções disponíveis no mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/como-avaliar-corretamente-um-gerador-de-conteudo-com-ia-gratis-guia-de-compra-se.jpg"
+heroImage: "https://images.pexels.com/photos/7937361/pexels-photo-7937361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-gratis-ia"
   - "avaliacao-ferramentas-gratuitas"

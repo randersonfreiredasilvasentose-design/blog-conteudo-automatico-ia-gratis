@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o uso de um Gerador de Conteúdo Com IA Grátis guia de compra"
 description: "Mitos e verdades sobre o uso de um Gerador de Conteúdo Com IA Grátis guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-o-uso-de-um-gerador-de-conteudo-com-ia-gratis-guia-de-com.jpg"
+heroImage: "https://images.pexels.com/photos/16544949/pexels-photo-16544949.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mitos"
   - "verdades"

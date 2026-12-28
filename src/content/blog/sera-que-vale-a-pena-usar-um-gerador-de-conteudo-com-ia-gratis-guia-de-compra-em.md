@@ -2,7 +2,7 @@
 title: "Será que vale a pena usar um Gerador de Conteúdo Com IA Grátis guia de compra em 2024?"
 description: "Será que vale a pena usar um Gerador de Conteúdo Com IA Grátis guia de compra em 2024?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-usar-um-gerador-de-conteudo-com-ia-gratis-guia-de-compra-em.jpg"
+heroImage: "https://images.pexels.com/photos/16474960/pexels-photo-16474960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com IA"
   - "SEO em blogs e sites"

@@ -2,7 +2,7 @@
 title: "Avaliação sem censura do Gerador de Conteúdo Com IA Grátis guia de compra mais famoso"
 description: "Avaliação sem censura do Gerador de Conteúdo Com IA Grátis guia de compra mais famoso"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-sem-censura-do-gerador-de-conteudo-com-ia-gratis-guia-de-compra-mais-f.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "marketing digital"

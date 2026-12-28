@@ -2,7 +2,7 @@
 title: "Por que seu Gerador de Conteúdo Com IA Grátis erros comuns estão destruindo seu SEO"
 description: "Por que seu Gerador de Conteúdo Com IA Grátis erros comuns estão destruindo seu SEO"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-seu-gerador-de-conteudo-com-ia-gratis-erros-comuns-estao-destruindo-seu-.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "GeradorDeConteúdoIA"

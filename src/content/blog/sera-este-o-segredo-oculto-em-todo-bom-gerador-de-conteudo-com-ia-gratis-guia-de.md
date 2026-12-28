@@ -2,7 +2,7 @@
 title: "Será este o segredo oculto em todo bom Gerador de Conteúdo Com IA Grátis guia de compra?"
 description: "Será este o segredo oculto em todo bom Gerador de Conteúdo Com IA Grátis guia de compra?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-este-o-segredo-oculto-em-todo-bom-gerador-de-conteudo-com-ia-gratis-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/5614119/pexels-photo-5614119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo IA Grátis"
   - "SEO conteúdo digital"

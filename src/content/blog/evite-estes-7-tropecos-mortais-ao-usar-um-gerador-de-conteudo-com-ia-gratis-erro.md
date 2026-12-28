@@ -2,7 +2,7 @@
 title: "Evite estes 7 tropeços mortais ao usar um Gerador de Conteúdo Com IA Grátis erros comuns"
 description: "Evite estes 7 tropeços mortais ao usar um Gerador de Conteúdo Com IA Grátis erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/evite-estes-7-tropecos-mortais-ao-usar-um-gerador-de-conteudo-com-ia-gratis-erro.jpg"
+heroImage: "https://images.pexels.com/photos/4271933/pexels-photo-4271933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo_ia_gratis"
   - "seo_para_blogs_br"

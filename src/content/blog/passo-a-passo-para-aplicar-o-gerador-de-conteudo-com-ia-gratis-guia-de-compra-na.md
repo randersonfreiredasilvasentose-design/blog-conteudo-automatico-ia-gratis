@@ -2,7 +2,7 @@
 title: "Passo a passo para aplicar o Gerador de Conteúdo Com IA Grátis guia de compra na sua rotina"
 description: "Passo a passo para aplicar o Gerador de Conteúdo Com IA Grátis guia de compra na sua rotina"
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-para-aplicar-o-gerador-de-conteudo-com-ia-gratis-guia-de-compra-na.jpg"
+heroImage: "https://images.pexels.com/photos/20870805/pexels-photo-20870805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerenciamento de conteúdo"
   - "SEO"

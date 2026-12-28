@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes que ninguém te conta sobre o Gerador de Conteúdo Com IA Grátis guia de compra"
 description: "Fatos surpreendentes que ninguém te conta sobre o Gerador de Conteúdo Com IA Grátis guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/fatos-surpreendentes-que-ninguem-te-conta-sobre-o-gerador-de-conteudo-com-ia-gra.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo com IA Grátis"
   - "Ferramentas Digitais Gratuitas"

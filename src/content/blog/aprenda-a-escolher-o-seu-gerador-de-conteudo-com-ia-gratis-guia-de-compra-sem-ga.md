@@ -2,7 +2,7 @@
 title: "Aprenda a escolher o seu Gerador de Conteúdo Com IA Grátis guia de compra sem gastar nada"
 description: "Aprenda a escolher o seu Gerador de Conteúdo Com IA Grátis guia de compra sem gastar nada"
 pubDate: "2026-12-28"
-heroImage: "/images/aprenda-a-escolher-o-seu-gerador-de-conteudo-com-ia-gratis-guia-de-compra-sem-ga.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA Grátis"
   - "SEO"

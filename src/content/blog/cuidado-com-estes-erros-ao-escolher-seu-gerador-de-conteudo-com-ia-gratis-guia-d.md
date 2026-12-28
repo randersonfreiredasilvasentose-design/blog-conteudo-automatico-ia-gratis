@@ -2,7 +2,7 @@
 title: "Cuidado com estes erros ao escolher seu Gerador de Conteúdo Com IA Grátis guia de compra"
 description: "Cuidado com estes erros ao escolher seu Gerador de Conteúdo Com IA Grátis guia de compra"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-com-estes-erros-ao-escolher-seu-gerador-de-conteudo-com-ia-gratis-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado"
   - "estes"
