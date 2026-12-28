@@ -2,7 +2,7 @@
 title: "Fatos que ninguém conta sobre as limitações de um Gerador de Conteúdo Com IA Grátis comparativos."
 description: "Fatos que ninguém conta sobre as limitações de um Gerador de Conteúdo Com IA Grátis comparativos."
 pubDate: "2026-12-28"
-heroImage: "/images/fatos-que-ninguem-conta-sobre-as-limitacoes-de-um-gerador-de-conteudo-com-ia-gra.jpg"
+heroImage: "https://images.pexels.com/photos/18510427/pexels-photo-18510427.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA gratuita"
   - "gerador de conteúdo"

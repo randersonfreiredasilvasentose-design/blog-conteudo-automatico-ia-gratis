@@ -2,7 +2,7 @@
 title: "Por que o mito do Gerador de Conteúdo Com IA Grátis comparativos perfeito está prejudicando seu blog?"
 description: "Por que o mito do Gerador de Conteúdo Com IA Grátis comparativos perfeito está prejudicando seu blog?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-o-mito-do-gerador-de-conteudo-com-ia-gratis-comparativos-perfeito-esta-p.jpg"
+heroImage: "https://images.pexels.com/photos/19825351/pexels-photo-19825351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "marketing digital"

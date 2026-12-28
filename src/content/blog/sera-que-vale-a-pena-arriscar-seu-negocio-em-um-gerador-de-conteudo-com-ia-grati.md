@@ -2,7 +2,7 @@
 title: "Será que vale a pena arriscar seu negócio em um Gerador de Conteúdo Com IA Grátis comparativos?"
 description: "Será que vale a pena arriscar seu negócio em um Gerador de Conteúdo Com IA Grátis comparativos?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-arriscar-seu-negocio-em-um-gerador-de-conteudo-com-ia-grati.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-com-ia-gratis"
   - "otimizacao-seo"

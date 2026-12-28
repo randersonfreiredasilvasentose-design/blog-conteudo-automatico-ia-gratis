@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis problemas e soluções: Como evitar armadilhas invisíveis"
 description: "Gerador de Conteúdo Com IA Grátis problemas e soluções: Como evitar armadilhas invisíveis"
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-como-evitar-armadilhas-in.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador"
   - "conteudo"

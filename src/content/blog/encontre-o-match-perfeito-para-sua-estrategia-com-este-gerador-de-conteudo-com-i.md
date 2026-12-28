@@ -2,7 +2,7 @@
 title: "Encontre o match perfeito para sua estratégia com este Gerador de Conteúdo Com IA Grátis comparativos."
 description: "Descubra o gerador de conteúdo com IA perfeito para sua estratégia digital neste comparativo completo e detalhado. Economize tempo e aumente a qualidade do seu conteúdo."
 pubDate: "2026-12-28"
-heroImage: "/images/encontre-o-match-perfeito-para-sua-estrategia-com-este-gerador-de-conteudo-com-i.jpg"
+heroImage: "https://images.pexels.com/photos/15635243/pexels-photo-15635243.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA"
   - "SEO otimização texto"

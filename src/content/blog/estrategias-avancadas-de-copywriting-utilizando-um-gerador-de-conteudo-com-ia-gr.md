@@ -2,7 +2,7 @@
 title: "Estratégias avançadas de copywriting utilizando um Gerador de Conteúdo Com IA Grátis comparativos."
 description: "Estratégias avançadas de copywriting utilizando um Gerador de Conteúdo Com IA Grátis comparativos."
 pubDate: "2026-12-28"
-heroImage: "/images/estrategias-avancadas-de-copywriting-utilizando-um-gerador-de-conteudo-com-ia-gr.jpg"
+heroImage: "https://images.pexels.com/photos/16027814/pexels-photo-16027814.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "copywriting avançado"
   - "gerador de conteúdo com ia gratuito"

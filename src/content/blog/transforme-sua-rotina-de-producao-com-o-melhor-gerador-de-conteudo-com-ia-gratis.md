@@ -2,7 +2,7 @@
 title: "Transforme sua rotina de produção com o melhor Gerador de Conteúdo Com IA Grátis comparativos avaliado."
 description: "Transforme sua rotina de produção com o melhor Gerador de Conteúdo Com IA Grátis comparativos avaliado."
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-sua-rotina-de-producao-com-o-melhor-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/4578660/pexels-photo-4578660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas de SEO"

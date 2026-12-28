@@ -2,7 +2,7 @@
 title: "Batalha aberta: testamos cada Gerador de Conteúdo Com IA Grátis comparativos do mercado atual."
 description: "Batalha aberta: testamos cada Gerador de Conteúdo Com IA Grátis comparativos do mercado atual."
 pubDate: "2026-12-28"
-heroImage: "/images/batalha-aberta-testamos-cada-gerador-de-conteudo-com-ia-gratis-comparativos-do-m.jpg"
+heroImage: "https://images.pexels.com/photos/16689016/pexels-photo-16689016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "batalha"
   - "aberta"

@@ -2,7 +2,7 @@
 title: "Confronto direto: o veredito definitivo sobre o Gerador de Conteúdo Com IA Grátis comparativos de 2024."
 description: "Confronto direto: o veredito definitivo sobre o Gerador de Conteúdo Com IA Grátis comparativos de 2024."
 pubDate: "2026-12-28"
-heroImage: "/images/confronto-direto-o-veredito-definitivo-sobre-o-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/29133849/pexels-photo-29133849.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "marketing-digital"

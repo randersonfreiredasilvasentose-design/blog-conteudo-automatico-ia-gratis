@@ -2,7 +2,7 @@
 title: "O lado oculto da gratuidade: avaliando o melhor Gerador de Conteúdo Com IA Grátis comparativos."
 description: "O lado oculto da gratuidade: avaliando o melhor Gerador de Conteúdo Com IA Grátis comparativos."
 pubDate: "2026-12-28"
-heroImage: "/images/o-lado-oculto-da-gratuidade-avaliando-o-melhor-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/5198201/pexels-photo-5198201.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramenta gratuita"

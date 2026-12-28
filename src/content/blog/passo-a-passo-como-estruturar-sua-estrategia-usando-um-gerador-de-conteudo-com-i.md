@@ -2,7 +2,7 @@
 title: "Passo a passo: como estruturar sua estratégia usando um Gerador de Conteúdo Com IA Grátis comparativos."
 description: "Passo a passo: como estruturar sua estratégia usando um Gerador de Conteúdo Com IA Grátis comparativos."
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-como-estruturar-sua-estrategia-usando-um-gerador-de-conteudo-com-i.jpg"
+heroImage: "https://images.pexels.com/photos/8438916/pexels-photo-8438916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteúdo_com_IA_grátis"
   - "estratégia_digital"

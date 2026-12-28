@@ -2,7 +2,7 @@
 title: "Performance real: como se sai o principal Gerador de Conteúdo Com IA Grátis comparativos do mercado."
 description: "Performance real: como se sai o principal Gerador de Conteúdo Com IA Grátis comparativos do mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/performance-real-como-se-sai-o-principal-gerador-de-conteudo-com-ia-gratis-compa.jpg"
+heroImage: "https://images.pexels.com/photos/6770775/pexels-photo-6770775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA"
   - "redação automática"
