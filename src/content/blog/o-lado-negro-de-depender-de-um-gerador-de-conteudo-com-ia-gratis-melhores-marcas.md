@@ -2,7 +2,7 @@
 title: "O lado negro de depender de um Gerador de Conteúdo Com IA Grátis melhores marcas."
 description: "O lado negro de depender de um Gerador de Conteúdo Com IA Grátis melhores marcas."
 pubDate: "2026-12-28"
-heroImage: "/images/o-lado-negro-de-depender-de-um-gerador-de-conteudo-com-ia-gratis-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/38773737/pexels-photo-38773737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo"
   - "inteligencia-artificial-gratis"

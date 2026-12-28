@@ -2,7 +2,7 @@
 title: "Comparativo Definitivo: Qual O Melhor Gerador de Conteúdo Com IA Grátis Em 2024?"
 description: "Comparativo Definitivo: Qual O Melhor Gerador de Conteúdo Com IA Grátis Em 2024?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-definitivo-qual-o-melhor-gerador-de-conteudo-com-ia-gratis-em-2024.jpg"
+heroImage: "https://images.pexels.com/photos/20870805/pexels-photo-20870805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "definitivo"

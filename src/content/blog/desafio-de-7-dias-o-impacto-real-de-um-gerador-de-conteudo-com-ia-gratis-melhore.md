@@ -2,7 +2,7 @@
 title: "Desafio de 7 dias: o impacto real de um Gerador de Conteúdo Com IA Grátis melhores marcas na sua rotina."
 description: "Desafio de 7 dias: o impacto real de um Gerador de Conteúdo Com IA Grátis melhores marcas na sua rotina."
 pubDate: "2026-12-28"
-heroImage: "/images/desafio-de-7-dias-o-impacto-real-de-um-gerador-de-conteudo-com-ia-gratis-melhore.jpg"
+heroImage: "https://images.pexels.com/photos/9283595/pexels-photo-9283595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "CopyAI"

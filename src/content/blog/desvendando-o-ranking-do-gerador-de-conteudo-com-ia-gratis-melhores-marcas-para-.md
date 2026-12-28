@@ -2,7 +2,7 @@
 title: "Desvendando o ranking do Gerador de Conteúdo Com IA Grátis melhores marcas para produtores de conteúdo."
 description: "Desvendando o ranking do Gerador de Conteúdo Com IA Grátis melhores marcas para produtores de conteúdo."
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-o-ranking-do-gerador-de-conteudo-com-ia-gratis-melhores-marcas-para-.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "produtor de conteúdo"

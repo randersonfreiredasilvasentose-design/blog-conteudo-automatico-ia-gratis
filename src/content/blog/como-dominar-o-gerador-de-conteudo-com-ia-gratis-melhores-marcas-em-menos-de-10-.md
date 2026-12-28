@@ -2,7 +2,7 @@
 title: "Como dominar o Gerador de Conteúdo Com IA Grátis melhores marcas em menos de 10 minutos."
 description: "Como dominar o Gerador de Conteúdo Com IA Grátis melhores marcas em menos de 10 minutos."
 pubDate: "2026-12-28"
-heroImage: "/images/como-dominar-o-gerador-de-conteudo-com-ia-gratis-melhores-marcas-em-menos-de-10-.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA para conteúdo"
   - "gerador gratuito"

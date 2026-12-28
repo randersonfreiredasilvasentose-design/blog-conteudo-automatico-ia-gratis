@@ -2,7 +2,7 @@
 title: "Testei 10 opções de Gerador de Conteúdo Com IA Grátis melhores marcas e o resultado surpreendeu."
 description: "Descubra os melhores geradores de conteúdo com IA gratuitos e saiba por que eles podem revolucionar a criação de textos online."
 pubDate: "2026-12-28"
-heroImage: "/images/testei-10-opcoes-de-gerador-de-conteudo-com-ia-gratis-melhores-marcas-e-o-result.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo Com IA"
   - "Ferramenta Grátis"

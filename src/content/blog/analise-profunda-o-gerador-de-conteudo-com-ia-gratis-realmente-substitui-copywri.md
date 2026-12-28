@@ -2,7 +2,7 @@
 title: "Análise Profunda: O Gerador de Conteúdo Com IA Grátis Realmente Substitui Copywriters Profissionais?"
 description: "Descubra se um gerador de conteúdo com IA gratuito pode realmente substituir os profissionais da redação. Conheça os prós e contras deste recurso revolucionário."
 pubDate: "2026-12-28"
-heroImage: "/images/analise-profunda-o-gerador-de-conteudo-com-ia-gratis-realmente-substitui-copywri.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "Geradores de Conteúdo"

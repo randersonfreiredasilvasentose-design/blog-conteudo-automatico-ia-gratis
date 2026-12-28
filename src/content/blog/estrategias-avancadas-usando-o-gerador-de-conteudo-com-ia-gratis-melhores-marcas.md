@@ -2,7 +2,7 @@
 title: "Estratégias avançadas usando o Gerador de Conteúdo Com IA Grátis melhores marcas para escalar vendas."
 description: "Estratégias avançadas usando o Gerador de Conteúdo Com IA Grátis melhores marcas para escalar vendas."
 pubDate: "2026-12-28"
-heroImage: "/images/estrategias-avancadas-usando-o-gerador-de-conteudo-com-ia-gratis-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/7970817/pexels-photo-7970817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo-ia-grátis"
   - "estratégias-de-marketing-digital"

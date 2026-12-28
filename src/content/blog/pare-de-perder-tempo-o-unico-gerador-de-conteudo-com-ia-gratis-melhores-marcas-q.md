@@ -2,7 +2,7 @@
 title: "Pare de perder tempo: o único Gerador de Conteúdo Com IA Grátis melhores marcas que você vai usar."
 description: "Pare de perder tempo: o único Gerador de Conteúdo Com IA Grátis melhores marcas que você vai usar."
 pubDate: "2026-12-28"
-heroImage: "/images/pare-de-perder-tempo-o-unico-gerador-de-conteudo-com-ia-gratis-melhores-marcas-q.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA"
   - "Redação Automática"

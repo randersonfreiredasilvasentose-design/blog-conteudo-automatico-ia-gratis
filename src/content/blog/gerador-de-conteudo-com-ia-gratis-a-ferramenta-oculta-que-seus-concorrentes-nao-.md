@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis: A Ferramenta Oculta Que Seus Concorrentes Não Querem Que Você Descubra"
 description: "Gerador de Conteúdo Com IA Grátis: A Ferramenta Oculta Que Seus Concorrentes Não Querem Que Você Descubra"
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-a-ferramenta-oculta-que-seus-concorrentes-nao-.jpg"
+heroImage: "https://images.pexels.com/photos/17859376/pexels-photo-17859376.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo-ia-grátis"
   - "ferramentas-digital"

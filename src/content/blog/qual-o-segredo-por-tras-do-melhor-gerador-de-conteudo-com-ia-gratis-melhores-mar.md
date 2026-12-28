@@ -2,7 +2,7 @@
 title: "Qual o segredo por trás do melhor Gerador de Conteúdo Com IA Grátis melhores marcas?"
 description: "Descubra o melhor gerador de conteúdo com IA gratuito e as marcas líderes do mercado. Aprenda a escolher a opção certa para você."
 pubDate: "2026-12-28"
-heroImage: "/images/qual-o-segredo-por-tras-do-melhor-gerador-de-conteudo-com-ia-gratis-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/33733702/pexels-photo-33733702.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdos com IA"
   - "ferramentas gratuitas de escrita criativa"

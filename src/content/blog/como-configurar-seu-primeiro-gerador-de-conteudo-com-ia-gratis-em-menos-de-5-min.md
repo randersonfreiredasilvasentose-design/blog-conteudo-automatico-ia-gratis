@@ -2,7 +2,7 @@
 title: "Como Configurar Seu Primeiro Gerador de Conteúdo Com IA Grátis Em Menos de 5 Minutos"
 description: "Como Configurar Seu Primeiro Gerador de Conteúdo Com IA Grátis Em Menos de 5 Minutos"
 pubDate: "2026-12-28"
-heroImage: "/images/como-configurar-seu-primeiro-gerador-de-conteudo-com-ia-gratis-em-menos-de-5-min.jpg"
+heroImage: "https://images.pexels.com/photos/20870797/pexels-photo-20870797.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador gratuito conteúdo ia"
   - "como configurar gerador de conteúdo"

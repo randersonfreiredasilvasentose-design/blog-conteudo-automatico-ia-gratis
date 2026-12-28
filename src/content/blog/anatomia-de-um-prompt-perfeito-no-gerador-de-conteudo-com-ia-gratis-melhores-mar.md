@@ -2,7 +2,7 @@
 title: "Anatomia de um prompt perfeito no Gerador de Conteúdo Com IA Grátis melhores marcas."
 description: "Anatomia de um prompt perfeito no Gerador de Conteúdo Com IA Grátis melhores marcas."
 pubDate: "2026-12-28"
-heroImage: "/images/anatomia-de-um-prompt-perfeito-no-gerador-de-conteudo-com-ia-gratis-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/6954006/pexels-photo-6954006.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA gratuita"
   - "gerador de conteúdo com IA"

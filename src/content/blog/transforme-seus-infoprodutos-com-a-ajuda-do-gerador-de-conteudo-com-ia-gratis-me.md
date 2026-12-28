@@ -2,7 +2,7 @@
 title: "Transforme seus infoprodutos com a ajuda do Gerador de Conteúdo Com IA Grátis melhores marcas."
 description: "Transforme seus infoprodutos com a ajuda do Gerador de Conteúdo Com IA Grátis melhores marcas."
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-seus-infoprodutos-com-a-ajuda-do-gerador-de-conteudo-com-ia-gratis-me.jpg"
+heroImage: "https://images.pexels.com/photos/41390019/pexels-photo-41390019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "infoprodutos"

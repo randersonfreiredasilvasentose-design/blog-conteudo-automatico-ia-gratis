@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o Gerador de Conteúdo Com IA Grátis melhores marcas que você precisa saber."
 description: "Mitos e verdades sobre o Gerador de Conteúdo Com IA Grátis melhores marcas que você precisa saber."
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-o-gerador-de-conteudo-com-ia-gratis-melhores-marcas-que-v.jpg"
+heroImage: "https://images.pexels.com/photos/38773740/pexels-photo-38773740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

@@ -2,7 +2,7 @@
 title: "Por Que 99% Dos Iniciantes Erram Ao Usar Um Gerador de Conteúdo Com IA Grátis?"
 description: "Por Que 99% Dos Iniciantes Erram Ao Usar Um Gerador de Conteúdo Com IA Grátis?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-99-dos-iniciantes-erram-ao-usar-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA gratuito"
   - "ferramentas de SEO gratuitas"
