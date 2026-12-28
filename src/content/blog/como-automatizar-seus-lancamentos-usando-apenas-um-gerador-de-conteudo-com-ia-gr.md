@@ -2,7 +2,7 @@
 title: "Como Automatizar Seus Lançamentos Usando Apenas um Gerador de Conteúdo Com IA Grátis"
 description: "Como Automatizar Seus Lançamentos Usando Apenas um Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/como-automatizar-seus-lancamentos-usando-apenas-um-gerador-de-conteudo-com-ia-gr.jpg"
+heroImage: "https://images.pexels.com/photos/8386357/pexels-photo-8386357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteudo IA"
   - "automatizacao marketing digital"

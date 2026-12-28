@@ -2,7 +2,7 @@
 title: "A Máquina de Vendas Oculta no Melhor Gerador de Conteúdo Com IA Grátis do Brasil"
 description: "Descubra o gerador de conteúdo com IA gratuito que está revolucionando a escrita criativa no Brasil. Analisamos as vantagens e desafios desta ferramenta inovadora."
 pubDate: "2026-12-28"
-heroImage: "/images/a-maquina-de-vendas-oculta-no-melhor-gerador-de-conteudo-com-ia-gratis-do-brasil.jpg"
+heroImage: "https://images.pexels.com/photos/15888818/pexels-photo-15888818.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA Grátis do Brasil"
   - "escritores criativos"

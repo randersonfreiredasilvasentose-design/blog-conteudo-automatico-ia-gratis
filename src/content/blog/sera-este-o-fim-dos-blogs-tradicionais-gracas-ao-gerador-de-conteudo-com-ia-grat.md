@@ -2,7 +2,7 @@
 title: "Será este o Fim dos Blogs Tradicionais Graças ao Gerador de Conteúdo Com IA Grátis?"
 description: "Será este o Fim dos Blogs Tradicionais Graças ao Gerador de Conteúdo Com IA Grátis?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-este-o-fim-dos-blogs-tradicionais-gracas-ao-gerador-de-conteudo-com-ia-grat.jpg"
+heroImage: "https://images.pexels.com/photos/16512862/pexels-photo-16512862.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradorDeConteudoIA"
   - "BlogTradicional"

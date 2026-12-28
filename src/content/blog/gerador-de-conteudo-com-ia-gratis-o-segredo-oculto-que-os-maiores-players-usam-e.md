@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis: O Segredo Oculto que os Maiores Players Usam em Segredo"
 description: "Descubra os segredos dos maiores especialistas em conteúdo digital e aprenda como usar geradores de IA gratuitos para criar textos únicos e atraentes."
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-o-segredo-oculto-que-os-maiores-players-usam-e.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo gratuito"
   - "IA no marketing digital"

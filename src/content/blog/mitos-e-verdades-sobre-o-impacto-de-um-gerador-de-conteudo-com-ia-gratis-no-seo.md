@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre o Impacto de um Gerador de Conteúdo Com IA Grátis no SEO"
 description: "Mitos e Verdades Sobre o Impacto de um Gerador de Conteúdo Com IA Grátis no SEO"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-o-impacto-de-um-gerador-de-conteudo-com-ia-gratis-no-seo.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "conteúdo digital"

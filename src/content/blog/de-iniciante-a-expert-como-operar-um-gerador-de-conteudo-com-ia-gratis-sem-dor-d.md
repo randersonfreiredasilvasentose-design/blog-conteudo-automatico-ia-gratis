@@ -2,7 +2,7 @@
 title: "De Iniciante a Expert: Como Operar um Gerador de Conteúdo Com IA Grátis Sem Dor de Cabeça"
 description: "De Iniciante a Expert: Como Operar um Gerador de Conteúdo Com IA Grátis Sem Dor de Cabeça"
 pubDate: "2026-12-28"
-heroImage: "/images/de-iniciante-a-expert-como-operar-um-gerador-de-conteudo-com-ia-gratis-sem-dor-d.jpg"
+heroImage: "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

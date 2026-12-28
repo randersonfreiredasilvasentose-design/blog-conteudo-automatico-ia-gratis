@@ -2,7 +2,7 @@
 title: "Pare de Pagar Caro: Como um Gerador de Conteúdo Com IA Grátis Supera Ferramentas de Assinatura"
 description: "Pare de Pagar Caro: Como um Gerador de Conteúdo Com IA Grátis Supera Ferramentas de Assinatura"
 pubDate: "2026-12-28"
-heroImage: "/images/pare-de-pagar-caro-como-um-gerador-de-conteudo-com-ia-gratis-supera-ferramentas-.jpg"
+heroImage: "https://images.pexels.com/photos/15863103/pexels-photo-15863103.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "conteúdo otimizado por IA"
   - "ferramentas gratuitas SEO"

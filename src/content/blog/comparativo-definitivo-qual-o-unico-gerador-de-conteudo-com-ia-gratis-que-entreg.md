@@ -2,7 +2,7 @@
 title: "Comparativo Definitivo: Qual o Único Gerador de Conteúdo Com IA Grátis que Entrega Textos Humanos?"
 description: "Comparativo Definitivo: Qual o Único Gerador de Conteúdo Com IA Grátis que Entrega Textos Humanos?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-definitivo-qual-o-unico-gerador-de-conteudo-com-ia-gratis-que-entreg.jpg"
+heroImage: "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de texto gratis com ia"
   - "escritores independentes"

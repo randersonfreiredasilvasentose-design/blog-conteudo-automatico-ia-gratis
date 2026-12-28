@@ -2,7 +2,7 @@
 title: "Será que Vale a Pena? Testei o Novo Gerador de Conteúdo Com IA Grátis do Mercado"
 description: "Será que Vale a Pena? Testei o Novo Gerador de Conteúdo Com IA Grátis do Mercado"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-testei-o-novo-gerador-de-conteudo-com-ia-gratis-do-mercado.jpg"
+heroImage: "https://images.pexels.com/photos/16587313/pexels-photo-16587313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "SEO digital"

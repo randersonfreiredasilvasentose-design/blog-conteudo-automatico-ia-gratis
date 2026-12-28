@@ -2,7 +2,7 @@
 title: "Análise Honesta: Este Gerador de Conteúdo Com IA Grátis Realmente Substitui um Redator?"
 description: "Análise Honesta: Este Gerador de Conteúdo Com IA Grátis Realmente Substitui um Redator?"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-honesta-este-gerador-de-conteudo-com-ia-gratis-realmente-substitui-um-re.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA em escrita criativa"
   - "ferramentas de geração de texto gratuito"

@@ -2,7 +2,7 @@
 title: "Desafio de 7 Dias: Escrevendo um Infoproduto Inteiro com um Gerador de Conteúdo Com IA Grátis"
 description: "Desafio de 7 Dias: Escrevendo um Infoproduto Inteiro com um Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/desafio-de-7-dias-escrevendo-um-infoproduto-inteiro-com-um-gerador-de-conteudo-c.jpg"
+heroImage: "https://images.pexels.com/photos/4176248/pexels-photo-4176248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "infoprodutos"
   - "gerador de conteúdo ia"

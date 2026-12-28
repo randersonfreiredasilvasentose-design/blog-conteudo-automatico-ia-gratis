@@ -2,7 +2,7 @@
 title: "Transforme Roteiros de Vídeos em Segundos com Este Gerador de Conteúdo Com IA Grátis"
 description: "Transforme Roteiros de Vídeos em Segundos com Este Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-roteiros-de-videos-em-segundos-com-este-gerador-de-conteudo-com-ia-gr.jpg"
+heroImage: "https://images.pexels.com/photos/41389959/pexels-photo-41389959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA"

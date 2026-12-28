@@ -2,7 +2,7 @@
 title: "Descubra o Melhor Gerador de Conteúdo Com IA Grátis para Escalar Seus Infoprodutos Hoje"
 description: "Descubra o melhor gerador de conteúdo com IA grátis para escalar seus infoprodutos. Veja nossa análise detalhada e escolha a ferramenta ideal para você."
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-o-melhor-gerador-de-conteudo-com-ia-gratis-para-escalar-seus-infoprodut.jpg"
+heroImage: "https://images.pexels.com/photos/20870805/pexels-photo-20870805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "descubra"
   - "melhor"

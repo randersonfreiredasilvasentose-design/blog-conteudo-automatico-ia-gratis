@@ -2,7 +2,7 @@
 title: "Tutorial Prático: Domine o Gerador de Conteúdo Com IA Grátis em Menos de 15 Minutos"
 description: "Tutorial Prático: Domine o Gerador de Conteúdo Com IA Grátis em Menos de 15 Minutos"
 pubDate: "2026-12-28"
-heroImage: "/images/tutorial-pratico-domine-o-gerador-de-conteudo-com-ia-gratis-em-menos-de-15-minut.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "otimizacao-do-conteudo-por-inteligencia-artificial"

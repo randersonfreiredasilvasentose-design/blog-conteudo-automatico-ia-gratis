@@ -2,7 +2,7 @@
 title: "Por Que 90% dos Empreendedores Digitais Usam Errado Este Gerador de Conteúdo Com IA Grátis?"
 description: "Por Que 90% dos Empreendedores Digitais Usam Errado Este Gerador de Conteúdo Com IA Grátis?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-90-dos-empreendedores-digitais-usam-errado-este-gerador-de-conteudo-com-.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "marketing digital"
   - "empreendedorismo"

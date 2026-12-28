@@ -2,7 +2,7 @@
 title: "Checklist Urgente: O que Verificar Antes de Publicar Textos de um Gerador de Conteúdo Com IA Grátis"
 description: "Checklist Urgente: O que Verificar Antes de Publicar Textos de um Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-urgente-o-que-verificar-antes-de-publicar-textos-de-um-gerador-de-cont.jpg"
+heroImage: "https://images.pexels.com/photos/11412596/pexels-photo-11412596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-IA"
   - "plágio-em-textos-automaticamente-generados"

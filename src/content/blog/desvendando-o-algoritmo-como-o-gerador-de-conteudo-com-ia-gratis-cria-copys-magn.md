@@ -2,7 +2,7 @@
 title: "Desvendando o Algoritmo: Como o Gerador de Conteúdo Com IA Grátis Cria Copys Magnéticas"
 description: "Desvendando o Algoritmo: Como o Gerador de Conteúdo Com IA Grátis Cria Copys Magnéticas"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-o-algoritmo-como-o-gerador-de-conteudo-com-ia-gratis-cria-copys-magn.jpg"
+heroImage: "https://images.pexels.com/photos/18524070/pexels-photo-18524070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA para Marketing Digital"
   - "Geradores de Conteúdo Grátis"

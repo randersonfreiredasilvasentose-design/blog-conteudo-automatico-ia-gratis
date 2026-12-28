@@ -2,7 +2,7 @@
 title: "Erros Fatais que Você Comete ao Utilizar um Gerador de Conteúdo Com IA Grátis"
 description: "Evite os principais erros ao usar geradores de conteúdo com IA gratuitos e descubra como otimizar sua produção de texto para o máximo desempenho."
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-utilizar-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/16094046/pexels-photo-16094046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com IA gratuitos"
   - "marketing digital"
