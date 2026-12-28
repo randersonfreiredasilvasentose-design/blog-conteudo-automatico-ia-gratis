@@ -2,7 +2,7 @@
 title: "Testamos 15 Dias Um Gerador de Conteúdo Com IA Grátis E O Resultado Foi Surpreendente"
 description: "Testamos 15 Dias Um Gerador de Conteúdo Com IA Grátis E O Resultado Foi Surpreendente"
 pubDate: "2026-12-28"
-heroImage: "/images/testamos-15-dias-um-gerador-de-conteudo-com-ia-gratis-e-o-resultado-foi-surpreen.jpg"
+heroImage: "https://images.pexels.com/photos/5473955/pexels-photo-5473955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo baseado IA"
   - "otimização conteúdo para blogs"

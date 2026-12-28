@@ -2,7 +2,7 @@
 title: "Será Que Vale A Pena Substituir Copywriters Pelo Gerador de Conteúdo Com IA Grátis?"
 description: "Será Que Vale A Pena Substituir Copywriters Pelo Gerador de Conteúdo Com IA Grátis?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-substituir-copywriters-pelo-gerador-de-conteudo-com-ia-grat.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo-ia"
   - "copywriters-profissionais"

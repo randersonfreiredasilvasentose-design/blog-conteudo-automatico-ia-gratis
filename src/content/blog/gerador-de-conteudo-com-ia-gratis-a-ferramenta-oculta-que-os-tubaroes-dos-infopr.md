@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis: A Ferramenta Oculta Que Os Tubarões Dos Infoprodutos Usam Escondido"
 description: "Gerador de Conteúdo Com IA Grátis: A Ferramenta Oculta Que Os Tubarões Dos Infoprodutos Usam Escondido"
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-a-ferramenta-oculta-que-os-tubaroes-dos-infopr.jpg"
+heroImage: "https://images.pexels.com/photos/30530402/pexels-photo-30530402.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com ia grátis"
   - "infoprodutos"

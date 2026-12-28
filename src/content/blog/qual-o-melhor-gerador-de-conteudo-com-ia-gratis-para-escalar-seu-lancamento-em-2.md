@@ -2,7 +2,7 @@
 title: "Qual O Melhor Gerador de Conteúdo Com IA Grátis Para Escalar Seu Lançamento Em 2024?"
 description: "Qual O Melhor Gerador de Conteúdo Com IA Grátis Para Escalar Seu Lançamento Em 2024?"
 pubDate: "2026-12-28"
-heroImage: "/images/qual-o-melhor-gerador-de-conteudo-com-ia-gratis-para-escalar-seu-lancamento-em-2.jpg"
+heroImage: "https://images.pexels.com/photos/20870797/pexels-photo-20870797.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "qual"
   - "melhor"

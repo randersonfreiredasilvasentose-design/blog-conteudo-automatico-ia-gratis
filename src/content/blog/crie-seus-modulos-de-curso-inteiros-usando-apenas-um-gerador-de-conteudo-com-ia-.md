@@ -2,7 +2,7 @@
 title: "Crie Seus Módulos De Curso Inteiros Usando Apenas Um Gerador de Conteúdo Com IA Grátis"
 description: "Descubra como criar módulos de curso completos usando um gerador de conteúdo com IA gratuito. Aprenda a otimizar seu tempo e aumentar sua produtividade."
 pubDate: "2026-12-28"
-heroImage: "/images/crie-seus-modulos-de-curso-inteiros-usando-apenas-um-gerador-de-conteudo-com-ia-.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteudo ia"
   - "criação curso online"

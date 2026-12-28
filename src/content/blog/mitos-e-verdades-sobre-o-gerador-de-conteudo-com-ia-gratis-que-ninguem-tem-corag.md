@@ -2,7 +2,7 @@
 title: "Mitos E Verdades Sobre O Gerador de Conteúdo Com IA Grátis Que Ninguém Tem Coragem De Contar"
 description: "Mitos E Verdades Sobre O Gerador de Conteúdo Com IA Grátis Que Ninguém Tem Coragem De Contar"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-o-gerador-de-conteudo-com-ia-gratis-que-ninguem-tem-corag.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA gratuita"
   - "conteúdo de qualidade"

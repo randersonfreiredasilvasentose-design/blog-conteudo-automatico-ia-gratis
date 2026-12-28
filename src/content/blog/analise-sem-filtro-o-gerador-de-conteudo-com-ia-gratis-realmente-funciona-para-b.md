@@ -2,7 +2,7 @@
 title: "Análise Sem Filtro: O Gerador de Conteúdo Com IA Grátis Realmente Funciona Para Blog E Instagram?"
 description: "Descubra se o gerador de conteúdo com IA gratuito é realmente útil para blogs e Instagram. Analisamos as vantagens, desvantagens e dicas práticas."
 pubDate: "2026-12-28"
-heroImage: "/images/analise-sem-filtro-o-gerador-de-conteudo-com-ia-gratis-realmente-funciona-para-b.jpg"
+heroImage: "https://images.pexels.com/photos/2882507/pexels-photo-2882507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA gratuito"
   - "ferramenta de geração automática gratuita"

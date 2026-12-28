@@ -2,7 +2,7 @@
 title: "Segredos De Bastidores: Como O Gerador de Conteúdo Com IA Grátis Salvou Meu Lançamento De Última Hora"
 description: "Segredos De Bastidores: Como O Gerador de Conteúdo Com IA Grátis Salvou Meu Lançamento De Última Hora"
 pubDate: "2026-12-28"
-heroImage: "/images/segredos-de-bastidores-como-o-gerador-de-conteudo-com-ia-gratis-salvou-meu-lanca.jpg"
+heroImage: "https://images.pexels.com/photos/4561939/pexels-photo-4561939.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "marketing digital"
   - "SEO"

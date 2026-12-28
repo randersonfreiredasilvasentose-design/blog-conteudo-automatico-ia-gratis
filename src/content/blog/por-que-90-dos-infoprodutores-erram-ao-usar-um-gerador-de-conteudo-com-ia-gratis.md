@@ -2,7 +2,7 @@
 title: "Por Que 90% Dos Infoprodutores Erram Ao Usar Um Gerador de Conteúdo Com IA Grátis"
 description: "Por Que 90% Dos Infoprodutores Erram Ao Usar Um Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-90-dos-infoprodutores-erram-ao-usar-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/30869149/pexels-photo-30869149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo"
   - "ia-gratuita"

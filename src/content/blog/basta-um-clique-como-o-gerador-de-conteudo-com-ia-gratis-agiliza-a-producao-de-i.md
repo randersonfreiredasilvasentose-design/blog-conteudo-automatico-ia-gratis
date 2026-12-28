@@ -2,7 +2,7 @@
 title: "Basta Um Clique: Como O Gerador de Conteúdo Com IA Grátis Agiliza A Produção De Infoprodutos"
 description: "Basta Um Clique: Como O Gerador de Conteúdo Com IA Grátis Agiliza A Produção De Infoprodutos"
 pubDate: "2026-12-28"
-heroImage: "/images/basta-um-clique-como-o-gerador-de-conteudo-com-ia-gratis-agiliza-a-producao-de-i.jpg"
+heroImage: "https://images.pexels.com/photos/31718971/pexels-photo-31718971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteúdo"
   - "IA_gratuita"

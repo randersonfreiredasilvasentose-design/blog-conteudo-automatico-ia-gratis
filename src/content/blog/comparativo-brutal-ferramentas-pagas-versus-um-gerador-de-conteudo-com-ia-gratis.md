@@ -2,7 +2,7 @@
 title: "Comparativo Brutal: Ferramentas Pagas Versus Um Gerador de Conteúdo Com IA Grátis"
 description: "Comparativo Brutal: Ferramentas Pagas Versus Um Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-brutal-ferramentas-pagas-versus-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/29262989/pexels-photo-29262989.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

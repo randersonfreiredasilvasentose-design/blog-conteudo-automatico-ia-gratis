@@ -2,7 +2,7 @@
 title: "Infoprodutores Iniciantes Precisam De Um Gerador de Conteúdo Com IA Grátis? A Resposta Definitiva"
 description: "Infoprodutores Iniciantes Precisam De Um Gerador de Conteúdo Com IA Grátis? A Resposta Definitiva"
 pubDate: "2026-12-28"
-heroImage: "/images/infoprodutores-iniciantes-precisam-de-um-gerador-de-conteudo-com-ia-gratis-a-res.jpg"
+heroImage: "https://images.pexels.com/photos/31177056/pexels-photo-31177056.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "infoprodutores"
   - "iniciantes"

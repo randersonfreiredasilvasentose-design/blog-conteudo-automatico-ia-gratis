@@ -2,7 +2,7 @@
 title: "Transforme Roteiros De Vídeo Em E-books Lucrativos Com Este Gerador de Conteúdo Com IA Grátis"
 description: "Transforme Roteiros De Vídeo Em E-books Lucrativos Com Este Gerador de Conteúdo Com IA Grátis"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-roteiros-de-video-em-e-books-lucrativos-com-este-gerador-de-conteudo-.jpg"
+heroImage: "https://images.pexels.com/photos/41390019/pexels-photo-41390019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteúdo_ia"
   - "geração_de_contúdo_com_inteligência_artificial"

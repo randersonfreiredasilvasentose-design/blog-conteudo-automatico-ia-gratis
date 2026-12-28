@@ -2,7 +2,7 @@
 title: "Como Configurar Um Gerador de Conteúdo Com IA Grátis Para Escrever Textos Que Vendem Como Água"
 description: "Descubra como configurar um gerador de conteúdo com IA grátis para criar textos persuasivos e lucrativos. Conheça as melhores ferramentas do mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/como-configurar-um-gerador-de-conteudo-com-ia-gratis-para-escrever-textos-que-ve.jpg"
+heroImage: "https://images.pexels.com/photos/5827838/pexels-photo-5827838.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo ia"
   - "marketing digital gratuito"

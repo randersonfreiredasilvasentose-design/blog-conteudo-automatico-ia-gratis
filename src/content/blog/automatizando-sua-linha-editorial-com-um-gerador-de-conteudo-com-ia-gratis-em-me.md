@@ -2,7 +2,7 @@
 title: "Automatizando Sua Linha Editorial Com Um Gerador de Conteúdo Com IA Grátis Em Menos De 10 Minutos"
 description: "Automatizando Sua Linha Editorial Com Um Gerador de Conteúdo Com IA Grátis Em Menos De 10 Minutos"
 pubDate: "2026-12-28"
-heroImage: "/images/automatizando-sua-linha-editorial-com-um-gerador-de-conteudo-com-ia-gratis-em-me.jpg"
+heroImage: "https://images.pexels.com/photos/8386357/pexels-photo-8386357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "automação editorial"
   - "inteligência artificial na escrita"
