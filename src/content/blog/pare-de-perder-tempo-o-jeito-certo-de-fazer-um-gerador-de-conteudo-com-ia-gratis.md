@@ -2,7 +2,7 @@
 title: "Pare de Perder Tempo! O Jeito Certo de Fazer um Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Pare de Perder Tempo! O Jeito Certo de Fazer um Gerador de Conteúdo Com IA Grátis como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/pare-de-perder-tempo-o-jeito-certo-de-fazer-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA grátis"

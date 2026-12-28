@@ -2,7 +2,7 @@
 title: "Desvendando os Algoritmos: O Gerador de Conteúdo Com IA Grátis como escolher Ideal para Infoprodutores"
 description: "Desvendando os Algoritmos: O Gerador de Conteúdo Com IA Grátis como escolher Ideal para Infoprodutores"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-os-algoritmos-o-gerador-de-conteudo-com-ia-gratis-como-escolher-idea.jpg"
+heroImage: "https://images.pexels.com/photos/41389978/pexels-photo-41389978.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inteligência artificial"
   - "geradores de conteúdo gratuitos"

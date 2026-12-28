@@ -2,7 +2,7 @@
 title: "Descubra o Segredo por Trás de um Gerador de Conteúdo Com IA Grátis como escolher sem cair em armadilhas"
 description: "Descubra o Segredo por Trás de um Gerador de Conteúdo Com IA Grátis como escolher sem cair em armadilhas"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-o-segredo-por-tras-de-um-gerador-de-conteudo-com-ia-gratis-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradorIA"
   - "ConteúdoGrátis"

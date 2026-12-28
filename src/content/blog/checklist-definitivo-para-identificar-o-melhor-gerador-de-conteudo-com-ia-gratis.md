@@ -2,7 +2,7 @@
 title: "Checklist Definitivo para Identificar o Melhor Gerador de Conteúdo Com IA Grátis como escolher Hoje"
 description: "Descubra o melhor gerador de conteúdo com IA grátis para otimizar seu marketing digital. Saiba como escolher a opção perfeita e evite erros comuns."
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-definitivo-para-identificar-o-melhor-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/35719566/pexels-photo-35719566.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo"
   - "IA"

@@ -2,7 +2,7 @@
 title: "Comparativo Brutal: Qual o Vencedor na Hora de um Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Comparativo Brutal: Qual o Vencedor na Hora de um Gerador de Conteúdo Com IA Grátis como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-brutal-qual-o-vencedor-na-hora-de-um-gerador-de-conteudo-com-ia-grat.jpg"
+heroImage: "https://images.pexels.com/photos/31449926/pexels-photo-31449926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "ferramentas gratuitas e pagas"

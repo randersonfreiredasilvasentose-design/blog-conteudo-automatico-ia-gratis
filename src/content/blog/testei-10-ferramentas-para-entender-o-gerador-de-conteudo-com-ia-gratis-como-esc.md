@@ -2,7 +2,7 @@
 title: "Testei 10 Ferramentas para Entender o Gerador de Conteúdo Com IA Grátis como escolher Perfeito"
 description: "Testei 10 Ferramentas para Entender o Gerador de Conteúdo Com IA Grátis como escolher Perfeito"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-10-ferramentas-para-entender-o-gerador-de-conteudo-com-ia-gratis-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA"
   - "ferramentas SEO"

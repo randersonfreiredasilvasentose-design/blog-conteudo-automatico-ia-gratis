@@ -2,7 +2,7 @@
 title: "Desafio de 7 Dias: Maximizando os Resultados de um Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Desafio de 7 Dias: Maximizando os Resultados de um Gerador de Conteúdo Com IA Grátis como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/desafio-de-7-dias-maximizando-os-resultados-de-um-gerador-de-conteudo-com-ia-gra.jpg"
+heroImage: "https://images.pexels.com/photos/38573657/pexels-photo-38573657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradorDeConteúdo"
   - "IAgrátis"

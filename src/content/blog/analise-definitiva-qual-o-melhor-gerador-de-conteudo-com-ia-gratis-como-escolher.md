@@ -2,7 +2,7 @@
 title: "Análise Definitiva: Qual o Melhor Gerador de Conteúdo Com IA Grátis como escolher para o seu nicho"
 description: "Análise Definitiva: Qual o Melhor Gerador de Conteúdo Com IA Grátis como escolher para o seu nicho"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-definitiva-qual-o-melhor-gerador-de-conteudo-com-ia-gratis-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

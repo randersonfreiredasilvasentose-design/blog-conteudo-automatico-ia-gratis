@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis comparativos: Qual ferramenta realmente entrega resultados sem cobrar nada?"
 description: "Descubra as melhores ferramentas gratuitas para gerar conteúdo com IA. Compare opções e saiba qual é a melhor escolha sem gastar um centavo."
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-comparativos-qual-ferramenta-realmente-entrega.jpg"
+heroImage: "https://images.pexels.com/photos/16689015/pexels-photo-16689015.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA grátis"

@@ -2,7 +2,7 @@
 title: "Será que Vale a Pena? Testando Cada Gerador de Conteúdo Com IA Grátis como escolher do Mercado Atual"
 description: "Será que Vale a Pena? Testando Cada Gerador de Conteúdo Com IA Grátis como escolher do Mercado Atual"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-testando-cada-gerador-de-conteudo-com-ia-gratis-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA"
   - "Ferramentas Grátis"

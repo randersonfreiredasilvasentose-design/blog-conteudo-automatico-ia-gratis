@@ -2,7 +2,7 @@
 title: "Transforme Seu Fluxo de Trabalho Dominando o Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Transforme Seu Fluxo de Trabalho Dominando o Gerador de Conteúdo Com IA Grátis como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-seu-fluxo-de-trabalho-dominando-o-gerador-de-conteudo-com-ia-gratis-c.jpg"
+heroImage: "https://images.pexels.com/photos/8849282/pexels-photo-8849282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-com-ia-gratis"
   - "fluxo-trabalho-profissional"
