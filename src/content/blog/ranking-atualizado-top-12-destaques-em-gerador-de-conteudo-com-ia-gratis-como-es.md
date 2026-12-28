@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Ranking Atualizado: Top 12 Destaques em Gerador de Conteúdo Com IA Grátis como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-gerador-de-conteudo-com-ia-gratis-como-es.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "inteligência artificial (IA)"

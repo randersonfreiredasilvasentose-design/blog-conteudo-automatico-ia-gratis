@@ -2,7 +2,7 @@
 title: "Iniciante em Gerador de Conteúdo Com IA Grátis como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Gerador de Conteúdo Com IA Grátis como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-gerador-de-conteudo-com-ia-gratis-como-escolher-comece-por-este-rot.jpg"
+heroImage: "https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "iniciar em IA gratuita"

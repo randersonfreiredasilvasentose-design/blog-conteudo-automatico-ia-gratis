@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Gerador de Conteúdo Com IA Grátis como escolher: 6 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Gerador de Conteúdo Com IA Grátis como escolher: 6 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-gerador-de-conteudo-com-ia-gratis-como-escolher-6-erros.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores_de_conteúdo_gratuitos"
   - "IA_em_marketing"

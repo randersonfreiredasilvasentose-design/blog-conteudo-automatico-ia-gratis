@@ -2,7 +2,7 @@
 title: "Como Escolher Gerador de Conteúdo Com IA Grátis como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Gerador de Conteúdo Com IA Grátis como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-gerador-de-conteudo-com-ia-gratis-como-escolher-sem-jogar-dinheiro.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteudo IA"
   - "ferramentas gratuitas SEO"

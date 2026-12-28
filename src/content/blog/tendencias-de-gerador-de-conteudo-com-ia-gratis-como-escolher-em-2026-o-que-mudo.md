@@ -2,7 +2,7 @@
 title: "Tendências de Gerador de Conteúdo Com IA Grátis como escolher em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Gerador de Conteúdo Com IA Grátis como escolher em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-gerador-de-conteudo-com-ia-gratis-como-escolher-em-2026-o-que-mudo.jpg"
+heroImage: "https://images.pexels.com/photos/7562085/pexels-photo-7562085.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "tendências 2026"

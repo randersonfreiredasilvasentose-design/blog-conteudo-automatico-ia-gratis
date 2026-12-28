@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Gerador de Conteúdo Com IA Grátis como escolher Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Gerador de Conteúdo Com IA Grátis como escolher Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-gerador-de-conteudo-com-ia-gratis-como-escolher-que-fazem-t.jpg"
+heroImage: "https://images.pexels.com/photos/7563675/pexels-photo-7563675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de conteúdo"
   - "inteligência artificial"

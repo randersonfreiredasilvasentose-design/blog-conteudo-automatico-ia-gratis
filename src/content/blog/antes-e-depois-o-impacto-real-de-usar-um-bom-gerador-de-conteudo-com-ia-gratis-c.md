@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Gerador de Conteúdo Com IA Grátis como escolher"
 description: "Descubra como um gerador de conteúdo com IA grátis pode transformar sua estratégia de marketing e criação de conteúdos. Antes e depois reais."
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-gerador-de-conteudo-com-ia-gratis-c.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de texto ia"
   - "ferramentas gratis de seo"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis como escolher que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-gerador-de-conteudo-com-ia-gratis-como-escolher-que-voce-.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo_ia_gratis"
   - "escolha_do_produto"
