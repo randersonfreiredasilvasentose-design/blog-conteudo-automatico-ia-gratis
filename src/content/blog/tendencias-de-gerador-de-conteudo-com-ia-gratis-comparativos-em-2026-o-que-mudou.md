@@ -2,7 +2,7 @@
 title: "Tendências de Gerador de Conteúdo Com IA Grátis comparativos em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Gerador de Conteúdo Com IA Grátis comparativos em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-gerador-de-conteudo-com-ia-gratis-comparativos-em-2026-o-que-mudou.jpg"
+heroImage: "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "tendencias-da-tecnologia-em-2026"

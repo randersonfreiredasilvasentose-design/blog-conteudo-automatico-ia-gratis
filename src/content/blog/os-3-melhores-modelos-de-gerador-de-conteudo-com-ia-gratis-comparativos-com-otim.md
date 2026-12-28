@@ -2,7 +2,7 @@
 title: "Os 3 Melhores Modelos de Gerador de Conteúdo Com IA Grátis comparativos com Ótimo Custo-Benefício"
 description: "Descubra os melhores geradores de conteúdo com IA gratuitos do mercado e escolha o que melhor atende às suas necessidades. Comparação detalhada e orientações práticas para auxiliar na decisão."
 pubDate: "2026-12-28"
-heroImage: "/images/os-3-melhores-modelos-de-gerador-de-conteudo-com-ia-gratis-comparativos-com-otim.jpg"
+heroImage: "https://images.pexels.com/photos/30875540/pexels-photo-30875540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo ia"
   - "rytr"

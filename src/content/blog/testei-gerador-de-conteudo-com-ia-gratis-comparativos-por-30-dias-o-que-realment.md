@@ -2,7 +2,7 @@
 title: "Testei Gerador de Conteúdo Com IA Grátis comparativos por 30 Dias: O Que Realmente Importa"
 description: "Testei Gerador de Conteúdo Com IA Grátis comparativos por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-gerador-de-conteudo-com-ia-gratis-comparativos-por-30-dias-o-que-realment.jpg"
+heroImage: "https://images.pexels.com/photos/41390018/pexels-photo-41390018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA"
   - "Papagaio"

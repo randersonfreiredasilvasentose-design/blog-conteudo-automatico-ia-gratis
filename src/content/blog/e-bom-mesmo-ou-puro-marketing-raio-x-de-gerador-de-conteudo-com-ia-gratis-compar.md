@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Gerador de Conteúdo Com IA Grátis comparativos"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Gerador de Conteúdo Com IA Grátis comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-gerador-de-conteudo-com-ia-gratis-compar.jpg"
+heroImage: "https://images.pexels.com/photos/7550446/pexels-photo-7550446.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com ia"
   - "copy.ai"

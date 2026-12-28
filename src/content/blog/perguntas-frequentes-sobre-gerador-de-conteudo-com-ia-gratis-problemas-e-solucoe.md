@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis problemas e soluçõess Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis problemas e soluçõess Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "problemas comuns"

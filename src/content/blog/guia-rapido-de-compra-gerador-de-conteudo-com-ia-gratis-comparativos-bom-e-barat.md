@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Gerador de Conteúdo Com IA Grátis comparativos Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Gerador de Conteúdo Com IA Grátis comparativos Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-gerador-de-conteudo-com-ia-gratis-comparativos-bom-e-barat.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdos IA grátis"
   - "comparativo econômico premium"

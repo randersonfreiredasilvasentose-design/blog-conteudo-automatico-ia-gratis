@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Gerador de Conteúdo Com IA Grátis comparativos: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Gerador de Conteúdo Com IA Grátis comparativos: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-gerador-de-conteudo-com-ia-gratis-comparativos-onde-realmen.jpg"
+heroImage: "https://images.pexels.com/photos/15635394/pexels-photo-15635394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo"
   - "inteligencia_artificial"

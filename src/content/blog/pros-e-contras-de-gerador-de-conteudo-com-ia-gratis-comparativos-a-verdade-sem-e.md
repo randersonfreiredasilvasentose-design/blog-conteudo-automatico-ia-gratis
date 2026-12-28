@@ -2,7 +2,7 @@
 title: "Prós e Contras de Gerador de Conteúdo Com IA Grátis comparativos: A Verdade Sem Enrolação"
 description: "Prós e Contras de Gerador de Conteúdo Com IA Grátis comparativos: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-gerador-de-conteudo-com-ia-gratis-comparativos-a-verdade-sem-e.jpg"
+heroImage: "https://images.pexels.com/photos/32713414/pexels-photo-32713414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo_gratis"
   - "IA_em_marketing"

@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 6 Destaques em Gerador de Conteúdo Com IA Grátis comparativos"
 description: "Ranking Atualizado: Top 6 Destaques em Gerador de Conteúdo Com IA Grátis comparativos"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-6-destaques-em-gerador-de-conteudo-com-ia-gratis-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/30869149/pexels-photo-30869149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo"
   - "IA em Marketing Digital"

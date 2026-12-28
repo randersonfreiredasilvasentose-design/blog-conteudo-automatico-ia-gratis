@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis comparativos que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-gerador-de-conteudo-com-ia-gratis-comparativos-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/22064490/pexels-photo-22064490.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas gratuitas"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 7 Opções de Gerador de Conteúdo Com IA Grátis comparativos Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 7 Opções de Gerador de Conteúdo Com IA Grátis comparativos Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-7-opcoes-de-gerador-de-conteudo-com-ia-gratis-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/5933/color-paint-palette-wall-painting.jpg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA gratuito"
   - "criação de conteúdo digital"

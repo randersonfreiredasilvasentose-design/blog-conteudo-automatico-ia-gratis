@@ -2,7 +2,7 @@
 title: "Iniciante em Gerador de Conteúdo Com IA Grátis comparativos? Comece por Este Roteiro Simples"
 description: "Iniciante em Gerador de Conteúdo Com IA Grátis comparativos? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-gerador-de-conteudo-com-ia-gratis-comparativos-comece-por-este-rote.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo"
   - "Inteligência Artificial"
