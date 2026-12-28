@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o Gerador de Conteúdo Com IA Grátis problemas e soluções ocultas"
 description: "Mitos e verdades sobre o Gerador de Conteúdo Com IA Grátis problemas e soluções ocultas"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/3872166/pexels-photo-3872166.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de conteúdo"
   - "inteligência artificial gratuita"

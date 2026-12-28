@@ -2,7 +2,7 @@
 title: "Como o Gerador de Conteúdo Com IA Grátis problemas e soluções impacta seu setup de infoproduto"
 description: "Como o Gerador de Conteúdo Com IA Grátis problemas e soluções impacta seu setup de infoproduto"
 pubDate: "2026-12-28"
-heroImage: "/images/como-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-impacta-seu-setup-.jpg"
+heroImage: "https://images.pexels.com/photos/41389983/pexels-photo-41389983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteudo IA gratuito"
   - "setup de infoproduto"

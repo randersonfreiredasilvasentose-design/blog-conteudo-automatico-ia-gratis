@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência ao Gerador de Conteúdo Com IA Grátis problemas e soluções diárias"
 description: "Guia de sobrevivência ao Gerador de Conteúdo Com IA Grátis problemas e soluções diárias"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-sobrevivencia-ao-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/15635394/pexels-photo-15635394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA grátis"
   - "problema e solução comgeradores de conteúdos gratuitos"

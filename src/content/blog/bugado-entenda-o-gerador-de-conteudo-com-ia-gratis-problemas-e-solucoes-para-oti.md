@@ -2,7 +2,7 @@
 title: "Bugado? Entenda o Gerador de Conteúdo Com IA Grátis problemas e soluções para otimizar fluxos"
 description: "Bugado? Entenda o Gerador de Conteúdo Com IA Grátis problemas e soluções para otimizar fluxos"
 pubDate: "2026-12-28"
-heroImage: "/images/bugado-entenda-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-para-oti.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteúdo_ia_grátis"
   - "otimização_fluxos_trabalho"

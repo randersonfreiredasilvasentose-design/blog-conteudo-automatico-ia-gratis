@@ -2,7 +2,7 @@
 title: "Descubra o Gerador de Conteúdo Com IA Grátis dúvidas frequentes antes de criar seu próximo infoproduto"
 description: "Descubra o Gerador de Conteúdo Com IA Grátis dúvidas frequentes antes de criar seu próximo infoproduto"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-antes-de-criar-s.jpg"
+heroImage: "https://images.pexels.com/photos/4913769/pexels-photo-4913769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo"
   - "Inteligência Artificial"

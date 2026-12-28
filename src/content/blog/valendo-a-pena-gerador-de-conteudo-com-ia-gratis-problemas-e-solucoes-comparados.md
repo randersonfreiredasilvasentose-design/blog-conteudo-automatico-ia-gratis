@@ -2,7 +2,7 @@
 title: "Valendo a pena? Gerador de Conteúdo Com IA Grátis problemas e soluções comparados"
 description: "Valendo a pena? Gerador de Conteúdo Com IA Grátis problemas e soluções comparados"
 pubDate: "2026-12-28"
-heroImage: "/images/valendo-a-pena-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-comparados.jpg"
+heroImage: "https://images.pexels.com/photos/8294629/pexels-photo-8294629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "problemas com ferramentas gratuitas"

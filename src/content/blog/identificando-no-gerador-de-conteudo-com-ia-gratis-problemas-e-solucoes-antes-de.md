@@ -2,7 +2,7 @@
 title: "Identificando no Gerador de Conteúdo Com IA Grátis problemas e soluções antes de lançar"
 description: "Identificando no Gerador de Conteúdo Com IA Grátis problemas e soluções antes de lançar"
 pubDate: "2026-12-28"
-heroImage: "/images/identificando-no-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-antes-de.jpg"
+heroImage: "https://images.pexels.com/photos/1921326/pexels-photo-1921326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador gratuito conteúdo IA"
   - "inteligência artificial escrita criativa"

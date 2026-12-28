@@ -2,7 +2,7 @@
 title: "Dominando o Gerador de Conteúdo Com IA Grátis problemas e soluções para escalar seu negócio"
 description: "Dominando o Gerador de Conteúdo Com IA Grátis problemas e soluções para escalar seu negócio"
 pubDate: "2026-12-28"
-heroImage: "/images/dominando-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-para-escalar-.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo ia"
   - "marketing digital gratuito"

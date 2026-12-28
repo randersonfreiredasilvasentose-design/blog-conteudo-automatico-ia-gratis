@@ -2,7 +2,7 @@
 title: "Superando o Gerador de Conteúdo Com IA Grátis problemas e soluções na criação de infoprodutos"
 description: "Superando o Gerador de Conteúdo Com IA Grátis problemas e soluções na criação de infoprodutos"
 pubDate: "2026-12-28"
-heroImage: "/images/superando-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-na-criacao-de.jpg"
+heroImage: "https://images.pexels.com/photos/16474955/pexels-photo-16474955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "conteúdo IA"
   - "infoprodutos"

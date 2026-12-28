@@ -2,7 +2,7 @@
 title: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis problemas e soluções definitivas"
 description: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis problemas e soluções definitivas"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-ao-usar-um-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-d.jpg"
+heroImage: "https://images.pexels.com/photos/41389983/pexels-photo-41389983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "erros-comuns-blogueiros"

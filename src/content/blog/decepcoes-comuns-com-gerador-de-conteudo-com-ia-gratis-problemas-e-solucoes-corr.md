@@ -2,7 +2,7 @@
 title: "Decepções comuns com Gerador de Conteúdo Com IA Grátis problemas e soluções corrigidas"
 description: "Decepções comuns com Gerador de Conteúdo Com IA Grátis problemas e soluções corrigidas"
 pubDate: "2026-12-28"
-heroImage: "/images/decepcoes-comuns-com-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-corr.jpg"
+heroImage: "https://images.pexels.com/photos/41389979/pexels-photo-41389979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo ia"
   - "ferramenta gratuita seo"

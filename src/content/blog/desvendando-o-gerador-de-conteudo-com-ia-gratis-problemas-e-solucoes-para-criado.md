@@ -2,7 +2,7 @@
 title: "Desvendando o Gerador de Conteúdo Com IA Grátis problemas e soluções para criadores de alto nível"
 description: "Desvendando o Gerador de Conteúdo Com IA Grátis problemas e soluções para criadores de alto nível"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-o-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoes-para-criado.jpg"
+heroImage: "https://images.pexels.com/photos/16474955/pexels-photo-16474955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "conteúdo IA"
   - "criação de conteúdo"
