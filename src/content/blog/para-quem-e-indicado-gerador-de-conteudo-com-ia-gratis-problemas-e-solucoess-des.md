@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Gerador de Conteúdo Com IA Grátis problemas e soluçõess? Descubra se Serve para Você"
 description: "Para Quem É Indicado Gerador de Conteúdo Com IA Grátis problemas e soluçõess? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoess-des.jpg"
+heroImage: "https://images.pexels.com/photos/3913031/pexels-photo-3913031.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador gratuito conteúdo com IA SEO marketing digital"
 ---

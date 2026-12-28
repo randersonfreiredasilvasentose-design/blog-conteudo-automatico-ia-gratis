@@ -2,7 +2,7 @@
 title: "7 Recursos Indispensáveis que Todo Bom Gerador de Conteúdo Com IA Grátis problemas e soluçõess Precisa Ter"
 description: "7 Recursos Indispensáveis que Todo Bom Gerador de Conteúdo Com IA Grátis problemas e soluçõess Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/7-recursos-indispensaveis-que-todo-bom-gerador-de-conteudo-com-ia-gratis-problem.jpg"
+heroImage: "https://images.pexels.com/photos/15635246/pexels-photo-15635246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "conteúdo digital"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Gerador de Conteúdo Com IA Grátis problemas e soluçõess: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Gerador de Conteúdo Com IA Grátis problemas e soluçõess: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoess-o-que.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA"

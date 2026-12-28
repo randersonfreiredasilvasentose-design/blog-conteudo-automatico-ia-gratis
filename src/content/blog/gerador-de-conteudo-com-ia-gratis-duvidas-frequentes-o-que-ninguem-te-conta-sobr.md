@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis dúvidas frequentes: O que ninguém te conta sobre ferramentas gratuitas"
 description: "Gerador de Conteúdo Com IA Grátis dúvidas frequentes: O que ninguém te conta sobre ferramentas gratuitas"
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-o-que-ninguem-te-conta-sobr.jpg"
+heroImage: "https://images.pexels.com/photos/30530410/pexels-photo-30530410.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA gratuita"
   - "gerador de conteúdo"

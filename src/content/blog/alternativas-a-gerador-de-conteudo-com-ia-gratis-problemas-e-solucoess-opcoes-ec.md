@@ -2,7 +2,7 @@
 title: "Alternativas a Gerador de Conteúdo Com IA Grátis problemas e soluçõess: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Gerador de Conteúdo Com IA Grátis problemas e soluçõess: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-gerador-de-conteudo-com-ia-gratis-problemas-e-solucoess-opcoes-ec.jpg"
+heroImage: "https://images.pexels.com/photos/16474955/pexels-photo-16474955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

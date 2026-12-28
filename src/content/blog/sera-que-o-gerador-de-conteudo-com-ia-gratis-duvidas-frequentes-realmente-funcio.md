@@ -2,7 +2,7 @@
 title: "Será que o Gerador de Conteúdo Com IA Grátis dúvidas frequentes realmente funciona para infoprodutores?"
 description: "Será que o Gerador de Conteúdo Com IA Grátis dúvidas frequentes realmente funciona para infoprodutores?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-realmente-funcio.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA"
   - "infoprodutos"
