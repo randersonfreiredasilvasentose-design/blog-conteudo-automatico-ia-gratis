@@ -2,7 +2,7 @@
 title: "Passo a passo: Configurando seu primeiro Gerador de Conteúdo Com IA Grátis manutenção do zero"
 description: "Passo a passo: Configurando seu primeiro Gerador de Conteúdo Com IA Grátis manutenção do zero"
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-configurando-seu-primeiro-gerador-de-conteudo-com-ia-gratis-manute.jpg"
+heroImage: "https://images.pexels.com/photos/15635246/pexels-photo-15635246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo IA Grátis"
   - "Configuração Inicial"

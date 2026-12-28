@@ -2,7 +2,7 @@
 title: "Maximize seus resultados com estas dicas de ouro para o Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Maximize seus resultados com estas dicas de ouro para o Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/maximize-seus-resultados-com-estas-dicas-de-ouro-para-o-gerador-de-conteudo-com-.jpg"
+heroImage: "https://images.pexels.com/photos/6755144/pexels-photo-6755144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "geração de conteúdos"

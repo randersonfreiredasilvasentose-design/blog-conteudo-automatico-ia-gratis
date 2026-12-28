@@ -2,7 +2,7 @@
 title: "Sete erros fatais ao usar o Gerador de Conteúdo Com IA Grátis manutenção que arruinam seu SEO"
 description: "Sete erros fatais ao usar o Gerador de Conteúdo Com IA Grátis manutenção que arruinam seu SEO"
 pubDate: "2026-12-28"
-heroImage: "/images/sete-erros-fatais-ao-usar-o-gerador-de-conteudo-com-ia-gratis-manutencao-que-arr.jpg"
+heroImage: "https://images.pexels.com/photos/927576/pexels-photo-927576.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA"
   - "SEO otimizado"

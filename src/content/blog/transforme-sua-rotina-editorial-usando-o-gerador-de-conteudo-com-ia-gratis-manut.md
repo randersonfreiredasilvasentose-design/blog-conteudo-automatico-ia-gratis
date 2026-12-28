@@ -2,7 +2,7 @@
 title: "Transforme sua rotina editorial usando o Gerador de Conteúdo Com IA Grátis manutenção inteligente"
 description: "Transforme sua rotina editorial usando o Gerador de Conteúdo Com IA Grátis manutenção inteligente"
 pubDate: "2026-12-28"
-heroImage: "/images/transforme-sua-rotina-editorial-usando-o-gerador-de-conteudo-com-ia-gratis-manut.jpg"
+heroImage: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerenciamento editorial"
   - "marketing digital"

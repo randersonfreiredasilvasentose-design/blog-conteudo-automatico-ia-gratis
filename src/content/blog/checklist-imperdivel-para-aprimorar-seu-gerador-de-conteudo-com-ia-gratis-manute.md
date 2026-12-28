@@ -2,7 +2,7 @@
 title: "Checklist imperdível para aprimorar seu Gerador de Conteúdo Com IA Grátis manutenção hoje"
 description: "Checklist imperdível para aprimorar seu Gerador de Conteúdo Com IA Grátis manutenção hoje"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-imperdivel-para-aprimorar-seu-gerador-de-conteudo-com-ia-gratis-manute.jpg"
+heroImage: "https://images.pexels.com/photos/8293680/pexels-photo-8293680.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "manutenção de ferramentas gratuitas"

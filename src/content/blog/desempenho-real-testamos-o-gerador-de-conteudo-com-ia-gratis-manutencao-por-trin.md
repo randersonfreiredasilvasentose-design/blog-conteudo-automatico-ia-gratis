@@ -2,7 +2,7 @@
 title: "Desempenho real: Testamos o Gerador de Conteúdo Com IA Grátis manutenção por trinta dias"
 description: "Desempenho real: Testamos o Gerador de Conteúdo Com IA Grátis manutenção por trinta dias"
 pubDate: "2026-12-28"
-heroImage: "/images/desempenho-real-testamos-o-gerador-de-conteudo-com-ia-gratis-manutencao-por-trin.jpg"
+heroImage: "https://images.pexels.com/photos/9242887/pexels-photo-9242887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desempenho"
   - "real"

@@ -2,7 +2,7 @@
 title: "Entenda a lógica de funcionamento do Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Entenda a lógica de funcionamento do Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-28"
-heroImage: "/images/entenda-a-logica-de-funcionamento-do-gerador-de-conteudo-com-ia-gratis-manutenca.jpg"
+heroImage: "https://images.pexels.com/photos/41390008/pexels-photo-41390008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradorIA"
   - "ConteúdoDigital"

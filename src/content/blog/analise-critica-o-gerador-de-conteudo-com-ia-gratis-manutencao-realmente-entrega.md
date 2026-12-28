@@ -2,7 +2,7 @@
 title: "Análise crítica: O Gerador de Conteúdo Com IA Grátis manutenção realmente entrega o que promete?"
 description: "Análise crítica: O Gerador de Conteúdo Com IA Grátis manutenção realmente entrega o que promete?"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-critica-o-gerador-de-conteudo-com-ia-gratis-manutencao-realmente-entrega.jpg"
+heroImage: "https://images.pexels.com/photos/8439001/pexels-photo-8439001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "critica"

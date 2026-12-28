@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir tempo no Gerador de Conteúdo Com IA Grátis manutenção atual?"
 description: "Será que vale a pena investir tempo no Gerador de Conteúdo Com IA Grátis manutenção atual?"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-investir-tempo-no-gerador-de-conteudo-com-ia-gratis-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/16094048/pexels-photo-16094048.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas gratuitas"
