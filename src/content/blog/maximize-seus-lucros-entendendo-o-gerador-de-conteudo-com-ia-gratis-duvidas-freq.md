@@ -2,7 +2,7 @@
 title: "Maximize seus lucros entendendo o Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Maximize seus lucros entendendo o Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/maximize-seus-lucros-entendendo-o-gerador-de-conteudo-com-ia-gratis-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/5428830/pexels-photo-5428830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteudo gratis"
   - "IA para geração automática de conteúdo"

@@ -2,7 +2,7 @@
 title: "Review honesto: Vale a pena confiar em um Gerador de Conteúdo Com IA Grátis dúvidas frequentes?"
 description: "Review honesto: Vale a pena confiar em um Gerador de Conteúdo Com IA Grátis dúvidas frequentes?"
 pubDate: "2026-12-28"
-heroImage: "/images/review-honesto-vale-a-pena-confiar-em-um-gerador-de-conteudo-com-ia-gratis-duvid.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com ia grátis"
   - "ferramentas gratuitas para marketing digital"

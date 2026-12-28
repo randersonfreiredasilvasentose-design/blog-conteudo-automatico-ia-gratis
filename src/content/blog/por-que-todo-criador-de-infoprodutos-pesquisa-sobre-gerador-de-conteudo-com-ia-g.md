@@ -2,7 +2,7 @@
 title: "Por que todo criador de infoprodutos pesquisa sobre Gerador de Conteúdo Com IA Grátis dúvidas frequentes?"
 description: "Por que todo criador de infoprodutos pesquisa sobre Gerador de Conteúdo Com IA Grátis dúvidas frequentes?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-todo-criador-de-infoprodutos-pesquisa-sobre-gerador-de-conteudo-com-ia-g.jpg"
+heroImage: "https://images.pexels.com/photos/36598855/pexels-photo-36598855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "infoprodutos"
   - "geradores de conteúdo com IA gratuitos"

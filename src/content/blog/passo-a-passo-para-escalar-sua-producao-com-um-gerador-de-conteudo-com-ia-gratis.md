@@ -2,7 +2,7 @@
 title: "Passo a passo para escalar sua produção com um Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Passo a passo para escalar sua produção com um Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/passo-a-passo-para-escalar-sua-producao-com-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/1767783/pexels-photo-1767783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "conteúdo digital"
   - "SEO"

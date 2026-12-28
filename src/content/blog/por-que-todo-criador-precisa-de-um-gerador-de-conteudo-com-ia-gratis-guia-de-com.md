@@ -2,7 +2,7 @@
 title: "Por que todo criador precisa de um Gerador de Conteúdo Com IA Grátis guia de compra definitivo"
 description: "Por que todo criador precisa de um Gerador de Conteúdo Com IA Grátis guia de compra definitivo"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-todo-criador-precisa-de-um-gerador-de-conteudo-com-ia-gratis-guia-de-com.jpg"
+heroImage: "https://images.pexels.com/photos/5614119/pexels-photo-5614119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "criadores digitais brasileiros"

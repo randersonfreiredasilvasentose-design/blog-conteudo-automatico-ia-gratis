@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes sobre o uso de Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Fatos surpreendentes sobre o uso de Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/fatos-surpreendentes-sobre-o-uso-de-gerador-de-conteudo-com-ia-gratis-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA gratuito"
   - "marketing digital"

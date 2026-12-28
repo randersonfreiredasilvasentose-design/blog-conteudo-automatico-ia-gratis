@@ -2,7 +2,7 @@
 title: "Checklist imperdível antes de escolher seu Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Checklist imperdível antes de escolher seu Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-imperdivel-antes-de-escolher-seu-gerador-de-conteudo-com-ia-gratis-duv.jpg"
+heroImage: "https://images.pexels.com/photos/5428825/pexels-photo-5428825.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores_de_conteúdo_com_IA_gratuitos"
   - "otimização_seo"

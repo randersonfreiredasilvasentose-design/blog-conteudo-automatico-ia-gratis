@@ -2,7 +2,7 @@
 title: "Desvendando os bastidores de um Gerador de Conteúdo Com IA Grátis dúvidas frequentes em 2024"
 description: "Desvendando os bastidores de um Gerador de Conteúdo Com IA Grátis dúvidas frequentes em 2024"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-os-bastidores-de-um-gerador-de-conteudo-com-ia-gratis-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/16380906/pexels-photo-16380906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "Gerador de Conteúdo"

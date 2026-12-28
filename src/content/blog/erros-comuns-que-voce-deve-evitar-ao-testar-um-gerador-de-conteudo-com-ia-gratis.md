@@ -2,7 +2,7 @@
 title: "Erros comuns que você deve evitar ao testar um Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Erros comuns que você deve evitar ao testar um Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-comuns-que-voce-deve-evitar-ao-testar-um-gerador-de-conteudo-com-ia-gratis.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "inteligência artificial no marketing digital"

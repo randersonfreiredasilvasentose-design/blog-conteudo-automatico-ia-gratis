@@ -2,7 +2,7 @@
 title: "Descubra o melhor Gerador de Conteúdo Com IA Grátis guia de compra para escalar seu infoproduto"
 description: "Descubra o melhor Gerador de Conteúdo Com IA Grátis guia de compra para escalar seu infoproduto"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-o-melhor-gerador-de-conteudo-com-ia-gratis-guia-de-compra-para-escalar-.jpg"
+heroImage: "https://images.pexels.com/photos/8439082/pexels-photo-8439082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de conteúdo"
   - "IA na escrita criativa"

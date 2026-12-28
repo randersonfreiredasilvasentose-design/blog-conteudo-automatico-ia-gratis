@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Qual o melhor Gerador de Conteúdo Com IA Grátis dúvidas frequentes do mercado?"
 description: "Descubra o melhor gerador de conteúdo com IA grátis para otimizar sua estratégia digital. Compare as opções do mercado e escolha a ferramenta certa."
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-definitivo-qual-o-melhor-gerador-de-conteudo-com-ia-gratis-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "ia gratuita"

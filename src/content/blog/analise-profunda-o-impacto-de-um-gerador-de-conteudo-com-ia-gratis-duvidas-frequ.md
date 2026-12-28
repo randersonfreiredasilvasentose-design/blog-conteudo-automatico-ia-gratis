@@ -2,7 +2,7 @@
 title: "Análise profunda: O impacto de um Gerador de Conteúdo Com IA Grátis dúvidas frequentes no seu SEO"
 description: "Análise profunda: O impacto de um Gerador de Conteúdo Com IA Grátis dúvidas frequentes no seu SEO"
 pubDate: "2026-12-28"
-heroImage: "/images/analise-profunda-o-impacto-de-um-gerador-de-conteudo-com-ia-gratis-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "conteúdo otimizado"

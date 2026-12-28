@@ -2,7 +2,7 @@
 title: "Como dominar um Gerador de Conteúdo Com IA Grátis dúvidas frequentes sem gastar nada"
 description: "Descubra como dominar um gerador de conteúdo com IA gratuitamente e aumente sua produtividade sem gastar nada."
 pubDate: "2026-12-28"
-heroImage: "/images/como-dominar-um-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-sem-gastar-.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA Grátis"
   - "Ferramenta Criativa Gratuita"
