@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Gerador de Conteúdo Com IA Grátis vale a pena Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Gerador de Conteúdo Com IA Grátis vale a pena Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-gerador-de-conteudo-com-ia-gratis-vale-a-pena-que-fazem-tod.jpg"
+heroImage: "https://images.pexels.com/photos/7563690/pexels-photo-7563690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradordeconteúdo"
   - "IAgratuito"

@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Gerador de Conteúdo Com IA Grátis vale a pena: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Gerador de Conteúdo Com IA Grátis vale a pena: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-gerador-de-conteudo-com-ia-gratis-vale-a-pena-prim.jpg"
+heroImage: "https://images.pexels.com/photos/270700/pexels-photo-270700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "SEO para blogs"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Gerador de Conteúdo Com IA Grátis vale a pena Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Gerador de Conteúdo Com IA Grátis vale a pena Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-gerador-de-conteudo-com-ia-gratis-vale-a-pena-depoi.jpg"
+heroImage: "https://images.pexels.com/photos/8294742/pexels-photo-8294742.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradorDeConteudoIA"
   - "SEOParaBloggers"

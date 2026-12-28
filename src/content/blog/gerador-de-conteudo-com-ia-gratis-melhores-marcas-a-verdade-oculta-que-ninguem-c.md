@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis melhores marcas: A verdade oculta que ninguém conta."
 description: "Gerador de Conteúdo Com IA Grátis melhores marcas: A verdade oculta que ninguém conta."
 pubDate: "2026-12-28"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-melhores-marcas-a-verdade-oculta-que-ninguem-c.jpg"
+heroImage: "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA gratuita"
   - "gerador de conteúdos"

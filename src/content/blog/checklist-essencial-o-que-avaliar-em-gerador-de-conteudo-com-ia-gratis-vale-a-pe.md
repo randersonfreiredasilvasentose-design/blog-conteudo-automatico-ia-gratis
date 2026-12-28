@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Gerador de Conteúdo Com IA Grátis vale a pena Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Gerador de Conteúdo Com IA Grátis vale a pena Antes de Fechar Pedido"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-gerador-de-conteudo-com-ia-gratis-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/8850721/pexels-photo-8850721.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com ia"
   - "ferramentas gratuitas de criação de conteúdo"

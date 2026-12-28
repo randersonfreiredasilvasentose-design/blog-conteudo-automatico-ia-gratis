@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: testei cada Gerador de Conteúdo Com IA Grátis melhores marcas do mercado."
 description: "Comparativo definitivo: testei cada Gerador de Conteúdo Com IA Grátis melhores marcas do mercado."
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-definitivo-testei-cada-gerador-de-conteudo-com-ia-gratis-melhores-ma.jpg"
+heroImage: "https://images.pexels.com/photos/41390018/pexels-photo-41390018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas gratuitas"

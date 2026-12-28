@@ -2,7 +2,7 @@
 title: "Erros fatais ao escolher um Gerador de Conteúdo Com IA Grátis melhores marcas para seu infoproduto."
 description: "Erros fatais ao escolher um Gerador de Conteúdo Com IA Grátis melhores marcas para seu infoproduto."
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-ao-escolher-um-gerador-de-conteudo-com-ia-gratis-melhores-marcas-pa.jpg"
+heroImage: "https://images.pexels.com/photos/18475682/pexels-photo-18475682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo"
   - "Infoprodutos"

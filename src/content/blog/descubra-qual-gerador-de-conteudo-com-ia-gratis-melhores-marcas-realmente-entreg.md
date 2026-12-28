@@ -2,7 +2,7 @@
 title: "Descubra qual Gerador de Conteúdo Com IA Grátis melhores marcas realmente entrega resultados em 2024."
 description: "Descubra qual Gerador de Conteúdo Com IA Grátis melhores marcas realmente entrega resultados em 2024."
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-qual-gerador-de-conteudo-com-ia-gratis-melhores-marcas-realmente-entreg.jpg"
+heroImage: "https://images.pexels.com/photos/16380906/pexels-photo-16380906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com IA grátis"
   - "melhor opção em 2024"

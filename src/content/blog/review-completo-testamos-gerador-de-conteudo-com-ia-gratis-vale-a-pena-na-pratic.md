@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Gerador de Conteúdo Com IA Grátis vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Gerador de Conteúdo Com IA Grátis vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-gerador-de-conteudo-com-ia-gratis-vale-a-pena-na-pratic.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "SEO"

@@ -2,7 +2,7 @@
 title: "Manutenção de Gerador de Conteúdo Com IA Grátis vale a pena: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Gerador de Conteúdo Com IA Grátis vale a pena: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-gerador-de-conteudo-com-ia-gratis-vale-a-pena-cuidados-simples-que.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "inteligência artificial"

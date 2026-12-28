@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Gerador de Conteúdo Com IA Grátis vale a pena com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Gerador de Conteúdo Com IA Grátis vale a pena com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-9-melhores-modelos-de-gerador-de-conteudo-com-ia-gratis-vale-a-pena-com-otimo.jpg"
+heroImage: "https://images.pexels.com/photos/36512806/pexels-photo-36512806.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "ferramentas gratuitas para criação automática de texto"

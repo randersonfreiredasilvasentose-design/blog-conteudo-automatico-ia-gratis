@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Gerador de Conteúdo Com IA Grátis vale a pena: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Gerador de Conteúdo Com IA Grátis vale a pena: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-gerador-de-conteudo-com-ia-gratis-vale-a-pena-onde-realment.jpg"
+heroImage: "https://images.pexels.com/photos/8438952/pexels-photo-8438952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA"
   - "marketing digital"

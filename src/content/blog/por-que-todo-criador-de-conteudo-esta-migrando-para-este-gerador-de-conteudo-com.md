@@ -2,7 +2,7 @@
 title: "Por que todo criador de conteúdo está migrando para este Gerador de Conteúdo Com IA Grátis melhores marcas?"
 description: "Descubra por que os criadores de conteúdo estão migrando para geradores de IA gratuitos e descubra as melhores marcas do mercado. Leia nosso guia completo."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-todo-criador-de-conteudo-esta-migrando-para-este-gerador-de-conteudo-com.jpg"
+heroImage: "https://images.pexels.com/photos/17654423/pexels-photo-17654423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de texto com ia gratuitos"
   - "copy.ai"

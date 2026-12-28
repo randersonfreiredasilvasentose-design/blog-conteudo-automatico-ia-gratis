@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis vale a pena Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis vale a pena Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-gerador-de-conteudo-com-ia-gratis-vale-a-pena-respond.jpg"
+heroImage: "https://images.pexels.com/photos/5428825/pexels-photo-5428825.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores-de-conteúdo-com-ia-gratuitos"
   - "inteligencia-artificial-no-marketing-digital"
