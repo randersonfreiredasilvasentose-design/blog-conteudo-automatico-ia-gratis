@@ -2,7 +2,7 @@
 title: "Por que todo infoprodutor discute se o Gerador de Conteúdo Com IA Grátis vale a pena?"
 description: "Descubra por que os criadores de conteúdo estão debatendo sobre o gerador gratuito com inteligência artificial e como ele pode impactar seus negócios."
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-todo-infoprodutor-discute-se-o-gerador-de-conteudo-com-ia-gratis-vale-a-.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "infoprodutor"

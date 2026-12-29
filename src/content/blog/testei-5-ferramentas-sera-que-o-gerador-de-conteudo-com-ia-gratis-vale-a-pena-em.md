@@ -2,7 +2,7 @@
 title: "Testei 5 ferramentas: será que o Gerador de Conteúdo Com IA Grátis vale a pena em 2024?"
 description: "Testei 5 ferramentas: será que o Gerador de Conteúdo Com IA Grátis vale a pena em 2024?"
 pubDate: "2026-12-29"
-heroImage: "/images/testei-5-ferramentas-sera-que-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-em.jpg"
+heroImage: "https://images.pexels.com/photos/8438998/pexels-photo-8438998.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "SEO para blogs"

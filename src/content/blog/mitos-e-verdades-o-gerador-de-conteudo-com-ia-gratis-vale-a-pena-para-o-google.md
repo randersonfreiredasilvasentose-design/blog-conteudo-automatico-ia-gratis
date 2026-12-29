@@ -2,7 +2,7 @@
 title: "Mitos e verdades: o Gerador de Conteúdo Com IA Grátis vale a pena para o Google?"
 description: "Descubra se um gerador de conteúdo com IA grátis é uma escolha inteligente para melhorar seu SEO e engajamento no Google. Nossa análise detalhada vai além dos mitos."
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-o-google.jpg"
+heroImage: "https://images.pexels.com/photos/18530501/pexels-photo-18530501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-gratis-ia"
   - "seo-google"

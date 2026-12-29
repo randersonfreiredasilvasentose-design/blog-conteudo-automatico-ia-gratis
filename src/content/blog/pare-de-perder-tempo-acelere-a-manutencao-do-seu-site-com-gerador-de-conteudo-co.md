@@ -2,7 +2,7 @@
 title: "Pare de perder tempo: Acelere a manutenção do seu site com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Acelere a manutenção do seu site com geradores de conteúdo baseados em IA gratuitos. Descubra as melhores ferramentas e conselhos para otimizar sua presença online."
 pubDate: "2026-12-29"
-heroImage: "/images/pare-de-perder-tempo-acelere-a-manutencao-do-seu-site-com-gerador-de-conteudo-co.jpg"
+heroImage: "https://images.pexels.com/photos/14690386/pexels-photo-14690386.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "manutenção do site"

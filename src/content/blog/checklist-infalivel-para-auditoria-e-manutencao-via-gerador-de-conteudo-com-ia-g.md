@@ -2,7 +2,7 @@
 title: "Checklist infalível para auditoria e manutenção via Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Checklist infalível para auditoria e manutenção via Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-infalivel-para-auditoria-e-manutencao-via-gerador-de-conteudo-com-ia-g.jpg"
+heroImage: "https://images.pexels.com/photos/9480107/pexels-photo-9480107.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "auditoria-de-conteudo-IA"
   - "manutencao-de-conteudo-gratis"

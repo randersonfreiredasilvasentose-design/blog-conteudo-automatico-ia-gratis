@@ -2,7 +2,7 @@
 title: "O futuro da automação aplicada à manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "O futuro da automação aplicada à manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/o-futuro-da-automacao-aplicada-a-manutencao-com-gerador-de-conteudo-com-ia-grati.jpg"
+heroImage: "https://images.pexels.com/photos/8386437/pexels-photo-8386437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "automação"
   - "manutenção industrial"

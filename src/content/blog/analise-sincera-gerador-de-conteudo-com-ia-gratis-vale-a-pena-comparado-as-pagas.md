@@ -2,7 +2,7 @@
 title: "Análise sincera: Gerador de Conteúdo Com IA Grátis vale a pena comparado às pagas?"
 description: "Análise sincera: Gerador de Conteúdo Com IA Grátis vale a pena comparado às pagas?"
 pubDate: "2026-12-29"
-heroImage: "/images/analise-sincera-gerador-de-conteudo-com-ia-gratis-vale-a-pena-comparado-as-pagas.jpg"
+heroImage: "https://images.pexels.com/photos/37685036/pexels-photo-37685036.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "conteúdo com IA"
   - "geradores gratuitos"

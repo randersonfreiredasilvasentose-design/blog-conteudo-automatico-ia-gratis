@@ -2,7 +2,7 @@
 title: "Gerador de Conteúdo Com IA Grátis vale a pena para quem está começando do zero?"
 description: "Descubra se os geradores de conteúdo com IA gratuitos são realmente uma boa opção para iniciantes. Analisamos as vantagens e desvantagens, além dos erros a evitar."
 pubDate: "2026-12-29"
-heroImage: "/images/gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-quem-esta-comecando-do-zero.jpg"
+heroImage: "https://images.pexels.com/photos/20870797/pexels-photo-20870797.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

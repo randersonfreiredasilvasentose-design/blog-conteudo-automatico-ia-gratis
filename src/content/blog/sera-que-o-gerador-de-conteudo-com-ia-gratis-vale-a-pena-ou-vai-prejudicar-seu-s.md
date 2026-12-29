@@ -2,7 +2,7 @@
 title: "Será que o Gerador de Conteúdo Com IA Grátis vale a pena ou vai prejudicar seu SEO?"
 description: "Será que o Gerador de Conteúdo Com IA Grátis vale a pena ou vai prejudicar seu SEO?"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-ou-vai-prejudicar-seu-s.jpg"
+heroImage: "https://images.pexels.com/photos/16544949/pexels-photo-16544949.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "otimização para motores de busca (SEO)"

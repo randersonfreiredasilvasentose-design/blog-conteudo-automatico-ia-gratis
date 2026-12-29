@@ -2,7 +2,7 @@
 title: "Como economizar tempo e orçamento na manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Como economizar tempo e orçamento na manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/como-economizar-tempo-e-orcamento-na-manutencao-com-gerador-de-conteudo-com-ia-g.jpg"
+heroImage: "https://images.pexels.com/photos/9755383/pexels-photo-9755383.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "otimizacao-content-marketing"

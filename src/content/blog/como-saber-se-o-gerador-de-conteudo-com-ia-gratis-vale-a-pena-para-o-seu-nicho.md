@@ -2,7 +2,7 @@
 title: "Como saber se o Gerador de Conteúdo Com IA Grátis vale a pena para o seu nicho?"
 description: "Descubra se um gerador de conteúdo com IA gratuito é realmente uma boa opção para o seu nicho. Analisamos os prós e contras, fornecendo conselhos valiosos."
 pubDate: "2026-12-29"
-heroImage: "/images/como-saber-se-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-o-seu-nicho.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com IA gratuitos"
   - "SEO para blogs"

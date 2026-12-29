@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre a segurança no Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Tudo o que você precisa saber sobre a segurança no Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-a-seguranca-no-gerador-de-conteudo-com-ia-gr.jpg"
+heroImage: "https://images.pexels.com/photos/9786322/pexels-photo-9786322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerenciamento de conteúdo"
   - "segurança online"

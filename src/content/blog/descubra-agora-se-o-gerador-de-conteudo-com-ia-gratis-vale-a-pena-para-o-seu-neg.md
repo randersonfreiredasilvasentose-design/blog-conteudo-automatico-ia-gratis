@@ -2,7 +2,7 @@
 title: "Descubra agora se o Gerador de Conteúdo Com IA Grátis vale a pena para o seu negócio digital."
 description: "Descubra se o gerador de conteúdo com IA grátis é uma opção viável para impulsionar seu negócio digital. Analisamos os prós e contras em detalhes."
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-agora-se-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-o-seu-neg.jpg"
+heroImage: "https://images.pexels.com/photos/8386437/pexels-photo-8386437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de conteúdo IA"
   - "ferramentas digitais gratuitas"

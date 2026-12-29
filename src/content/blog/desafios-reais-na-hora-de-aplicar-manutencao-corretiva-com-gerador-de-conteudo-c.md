@@ -2,7 +2,7 @@
 title: "Desafios reais na hora de aplicar manutenção corretiva com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Desafios reais na hora de aplicar manutenção corretiva com Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/desafios-reais-na-hora-de-aplicar-manutencao-corretiva-com-gerador-de-conteudo-c.jpg"
+heroImage: "https://images.pexels.com/photos/15635246/pexels-photo-15635246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador com ia"
   - "manutenção corretiva inteligente"
