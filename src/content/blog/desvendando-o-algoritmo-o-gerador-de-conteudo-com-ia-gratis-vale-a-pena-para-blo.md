@@ -2,7 +2,7 @@
 title: "Desvendando o algoritmo: o Gerador de Conteúdo Com IA Grátis vale a pena para blogs?"
 description: "Desvendando o algoritmo: o Gerador de Conteúdo Com IA Grátis vale a pena para blogs?"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-o-algoritmo-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-blo.jpg"
+heroImage: "https://images.pexels.com/photos/1921326/pexels-photo-1921326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador conteúdo IA gratuito"
   - "Blogueiro profissional"

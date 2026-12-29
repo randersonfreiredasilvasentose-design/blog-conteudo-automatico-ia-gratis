@@ -2,7 +2,7 @@
 title: "O segredo por trás do Gerador de Conteúdo Com IA Grátis vale a pena: vale o esforço?"
 description: "O segredo por trás do Gerador de Conteúdo Com IA Grátis vale a pena: vale o esforço?"
 pubDate: "2026-12-29"
-heroImage: "/images/o-segredo-por-tras-do-gerador-de-conteudo-com-ia-gratis-vale-a-pena-vale-o-esfor.jpg"
+heroImage: "https://images.pexels.com/photos/7148534/pexels-photo-7148534.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo com IA"
   - "Ferramenta gratuita"

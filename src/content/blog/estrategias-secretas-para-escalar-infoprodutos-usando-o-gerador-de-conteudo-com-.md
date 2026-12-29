@@ -2,7 +2,7 @@
 title: "Estratégias Secretas para Escalar Infoprodutos Usando o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Estratégias Secretas para Escalar Infoprodutos Usando o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/estrategias-secretas-para-escalar-infoprodutos-usando-o-gerador-de-conteudo-com-.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "infoprodutos"

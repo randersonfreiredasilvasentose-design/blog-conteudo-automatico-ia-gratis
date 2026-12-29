@@ -2,7 +2,7 @@
 title: "Análise Profunda: Testei Cada Gerador de Conteúdo Com IA Grátis melhores marcas para Você"
 description: "Análise Profunda: Testei Cada Gerador de Conteúdo Com IA Grátis melhores marcas para Você"
 pubDate: "2026-12-29"
-heroImage: "/images/analise-profunda-testei-cada-gerador-de-conteudo-com-ia-gratis-melhores-marcas-p.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "profunda"

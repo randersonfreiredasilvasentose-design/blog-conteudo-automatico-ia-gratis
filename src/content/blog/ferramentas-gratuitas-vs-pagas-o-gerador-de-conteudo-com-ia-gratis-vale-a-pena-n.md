@@ -2,7 +2,7 @@
 title: "Ferramentas gratuitas vs. pagas: o Gerador de Conteúdo Com IA Grátis vale a pena na prática?"
 description: "Ferramentas gratuitas vs. pagas: o Gerador de Conteúdo Com IA Grátis vale a pena na prática?"
 pubDate: "2026-12-29"
-heroImage: "/images/ferramentas-gratuitas-vs-pagas-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-n.jpg"
+heroImage: "https://images.pexels.com/photos/8438927/pexels-photo-8438927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdos"
   - "IA gratuita"

@@ -2,7 +2,7 @@
 title: "Desvendando os Mitos e Verdades Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Desvendando os Mitos e Verdades Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-os-mitos-e-verdades-sobre-o-gerador-de-conteudo-com-ia-gratis-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/38285024/pexels-photo-38285024.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "escrita criativa"

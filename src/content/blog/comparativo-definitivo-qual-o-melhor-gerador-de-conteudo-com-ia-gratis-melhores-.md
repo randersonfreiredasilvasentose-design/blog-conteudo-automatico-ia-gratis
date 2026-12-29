@@ -2,7 +2,7 @@
 title: "Comparativo Definitivo: Qual o Melhor Gerador de Conteúdo Com IA Grátis melhores marcas do Mercado?"
 description: "Comparativo Definitivo: Qual o Melhor Gerador de Conteúdo Com IA Grátis melhores marcas do Mercado?"
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-definitivo-qual-o-melhor-gerador-de-conteudo-com-ia-gratis-melhores-.jpg"
+heroImage: "https://images.pexels.com/photos/33733702/pexels-photo-33733702.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "definitivo"

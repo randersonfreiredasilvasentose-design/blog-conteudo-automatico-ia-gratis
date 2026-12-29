@@ -2,7 +2,7 @@
 title: "Erros Fatais que Você Comete ao Usar um Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Erros Fatais que Você Comete ao Usar um Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-usar-um-gerador-de-conteudo-com-ia-gratis-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/41389971/pexels-photo-41389971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

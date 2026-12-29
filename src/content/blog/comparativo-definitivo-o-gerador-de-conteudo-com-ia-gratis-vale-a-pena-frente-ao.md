@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: o Gerador de Conteúdo Com IA Grátis vale a pena frente aos concorrentes?"
 description: "Descubra se o Gerador de Conteúdo com IA Grátis é uma opção viável para você ou se vale a pena investir em um serviço premium. Compare prós e contras neste artigo detalhado."
 pubDate: "2026-12-29"
-heroImage: "/images/comparativo-definitivo-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-frente-ao.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo ia"
   - "ferramenta texto inteligência artificial"

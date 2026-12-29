@@ -2,7 +2,7 @@
 title: "Vale cada clique? Descubra se o Gerador de Conteúdo Com IA Grátis vale a pena hoje."
 description: "Vale cada clique? Descubra se o Gerador de Conteúdo Com IA Grátis vale a pena hoje."
 pubDate: "2026-12-29"
-heroImage: "/images/vale-cada-clique-descubra-se-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-hoj.jpg"
+heroImage: "https://images.pexels.com/photos/28667110/pexels-photo-28667110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo gratuito"
   - "inteligência artificial no marketing digital"

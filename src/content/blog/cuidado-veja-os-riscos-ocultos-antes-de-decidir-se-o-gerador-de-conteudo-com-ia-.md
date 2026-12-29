@@ -2,7 +2,7 @@
 title: "Cuidado! Veja os riscos ocultos antes de decidir se o Gerador de Conteúdo Com IA Grátis vale a pena."
 description: "Cuidado! Veja os riscos ocultos antes de decidir se o Gerador de Conteúdo Com IA Grátis vale a pena."
 pubDate: "2026-12-29"
-heroImage: "/images/cuidado-veja-os-riscos-ocultos-antes-de-decidir-se-o-gerador-de-conteudo-com-ia-.jpg"
+heroImage: "https://images.pexels.com/photos/38773739/pexels-photo-38773739.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-gratis-ia"
   - "segurança-digital"

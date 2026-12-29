@@ -2,7 +2,7 @@
 title: "Descubra Hoje o Verdadeiro Potencial do Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Descubra Hoje o Verdadeiro Potencial do Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-hoje-o-verdadeiro-potencial-do-gerador-de-conteudo-com-ia-gratis-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/18524070/pexels-photo-18524070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA grátis"
   - "melhores marcas de AI para criação de texto"

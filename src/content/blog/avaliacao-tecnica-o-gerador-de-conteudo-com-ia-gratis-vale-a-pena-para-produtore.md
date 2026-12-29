@@ -2,7 +2,7 @@
 title: "Avaliação técnica: o Gerador de Conteúdo Com IA Grátis vale a pena para produtores de cursos?"
 description: "Avaliação técnica: o Gerador de Conteúdo Com IA Grátis vale a pena para produtores de cursos?"
 pubDate: "2026-12-29"
-heroImage: "/images/avaliacao-tecnica-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena-para-produtore.jpg"
+heroImage: "https://images.pexels.com/photos/8439069/pexels-photo-8439069.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador Conteúdo IA"
   - "Produtor Cursos Online"

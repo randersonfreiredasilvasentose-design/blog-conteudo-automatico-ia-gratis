@@ -2,7 +2,7 @@
 title: "Radiografia completa do mercado para saber se o Gerador de Conteúdo Com IA Grátis vale a pena."
 description: "Radiografia completa do mercado para saber se o Gerador de Conteúdo Com IA Grátis vale a pena."
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-completa-do-mercado-para-saber-se-o-gerador-de-conteudo-com-ia-grati.jpg"
+heroImage: "https://images.pexels.com/photos/6502024/pexels-photo-6502024.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo Com IA Grátis"
   - "automação de conteúdo digital"

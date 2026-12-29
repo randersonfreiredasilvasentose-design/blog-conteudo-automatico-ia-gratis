@@ -2,7 +2,7 @@
 title: "Infoprodutores respondem: afinal, o Gerador de Conteúdo Com IA Grátis vale a pena?"
 description: "Infoprodutores respondem: afinal, o Gerador de Conteúdo Com IA Grátis vale a pena?"
 pubDate: "2026-12-29"
-heroImage: "/images/infoprodutores-respondem-afinal-o-gerador-de-conteudo-com-ia-gratis-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo Com IA Grátis"
   - "Infoprodutores"
