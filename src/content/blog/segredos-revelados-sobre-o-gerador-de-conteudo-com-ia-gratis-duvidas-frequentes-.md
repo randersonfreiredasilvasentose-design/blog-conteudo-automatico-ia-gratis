@@ -2,7 +2,7 @@
 title: "Segredos revelados sobre o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na criação de e-books"
 description: "Segredos revelados sobre o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na criação de e-books"
 pubDate: "2026-12-28"
-heroImage: "/images/segredos-revelados-sobre-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/6699465/pexels-photo-6699465.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA Grátis"
   - "criação de e-books"

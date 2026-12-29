@@ -2,7 +2,7 @@
 title: "Será que vale a pena? Analisando o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para criadores"
 description: "Será que vale a pena? Analisando o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para criadores"
 pubDate: "2026-12-28"
-heroImage: "/images/sera-que-vale-a-pena-analisando-o-gerador-de-conteudo-com-ia-gratis-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/16689015/pexels-photo-16689015.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo"
   - "IA_gratuita"

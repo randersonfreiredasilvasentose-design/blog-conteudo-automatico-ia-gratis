@@ -2,7 +2,7 @@
 title: "Bastidores: Como funciona o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na prática"
 description: "Bastidores: Como funciona o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na prática"
 pubDate: "2026-12-28"
-heroImage: "/images/bastidores-como-funciona-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/3206120/pexels-photo-3206120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador_de_conteudo_ia_gratis"
   - "beneficios_do_ai_no_marketing"

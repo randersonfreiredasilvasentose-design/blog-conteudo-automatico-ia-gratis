@@ -2,7 +2,7 @@
 title: "Descubra o Gerador de Conteúdo Com IA Grátis guia de compra definitivo para criadores iniciantes"
 description: "Descubra o Gerador de Conteúdo Com IA Grátis guia de compra definitivo para criadores iniciantes"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-o-gerador-de-conteudo-com-ia-gratis-guia-de-compra-definitivo-para-cria.jpg"
+heroImage: "https://images.pexels.com/photos/20870805/pexels-photo-20870805.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "SEO para criadores iniciantes"

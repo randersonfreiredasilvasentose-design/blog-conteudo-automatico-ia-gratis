@@ -2,7 +2,7 @@
 title: "Tudo o que você perguntou sobre o Gerador de Conteúdo Com IA Grátis dúvidas frequentes respondido aqui"
 description: "Tudo o que você perguntou sobre o Gerador de Conteúdo Com IA Grátis dúvidas frequentes respondido aqui"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-o-que-voce-perguntou-sobre-o-gerador-de-conteudo-com-ia-gratis-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA"
   - "SEO"

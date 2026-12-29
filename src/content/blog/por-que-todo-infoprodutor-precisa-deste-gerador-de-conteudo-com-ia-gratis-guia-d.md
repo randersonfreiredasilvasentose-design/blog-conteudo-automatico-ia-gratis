@@ -2,7 +2,7 @@
 title: "Por que todo infoprodutor precisa deste Gerador de Conteúdo Com IA Grátis guia de compra agora mesmo?"
 description: "Por que todo infoprodutor precisa deste Gerador de Conteúdo Com IA Grátis guia de compra agora mesmo?"
 pubDate: "2026-12-29"
-heroImage: "/images/por-que-todo-infoprodutor-precisa-deste-gerador-de-conteudo-com-ia-gratis-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/29502369/pexels-photo-29502369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA"
   - "Infoprodutor"

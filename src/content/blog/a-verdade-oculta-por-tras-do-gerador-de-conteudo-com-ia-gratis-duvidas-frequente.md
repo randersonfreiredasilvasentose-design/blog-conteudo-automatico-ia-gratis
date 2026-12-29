@@ -2,7 +2,7 @@
 title: "A verdade oculta por trás do Gerador de Conteúdo Com IA Grátis dúvidas frequentes revelada hoje"
 description: "A verdade oculta por trás do Gerador de Conteúdo Com IA Grátis dúvidas frequentes revelada hoje"
 pubDate: "2026-12-28"
-heroImage: "/images/a-verdade-oculta-por-tras-do-gerador-de-conteudo-com-ia-gratis-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA gratuito"
   - "benefícios e desvantagens de ferramentas gratuitas"

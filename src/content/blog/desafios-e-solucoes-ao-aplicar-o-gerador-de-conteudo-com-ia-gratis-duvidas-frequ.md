@@ -2,7 +2,7 @@
 title: "Desafios e soluções ao aplicar o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na sua rotina"
 description: "Desafios e soluções ao aplicar o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na sua rotina"
 pubDate: "2026-12-28"
-heroImage: "/images/desafios-e-solucoes-ao-aplicar-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "gerador de conteúdo gratuito"

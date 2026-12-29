@@ -2,7 +2,7 @@
 title: "Pare de errar! Entenda o Gerador de Conteúdo Com IA Grátis dúvidas frequentes de uma vez por todas"
 description: "Pare de errar! Entenda o Gerador de Conteúdo Com IA Grátis dúvidas frequentes de uma vez por todas"
 pubDate: "2026-12-28"
-heroImage: "/images/pare-de-errar-entenda-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-de-.jpg"
+heroImage: "https://images.pexels.com/photos/5473956/pexels-photo-5473956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "Gerador de Conteúdo"

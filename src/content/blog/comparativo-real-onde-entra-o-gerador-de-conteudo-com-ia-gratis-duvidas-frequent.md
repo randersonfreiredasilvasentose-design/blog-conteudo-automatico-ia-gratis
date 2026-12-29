@@ -2,7 +2,7 @@
 title: "Comparativo real: Onde entra o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na sua estratégia"
 description: "Comparativo real: Onde entra o Gerador de Conteúdo Com IA Grátis dúvidas frequentes na sua estratégia"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-onde-entra-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/8438956/pexels-photo-8438956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-com-ia"
   - "inteligencia-artificial"

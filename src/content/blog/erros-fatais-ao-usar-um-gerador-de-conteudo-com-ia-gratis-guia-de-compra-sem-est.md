@@ -2,7 +2,7 @@
 title: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis guia de compra sem estratégia prévia"
 description: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis guia de compra sem estratégia prévia"
 pubDate: "2026-12-29"
-heroImage: "/images/erros-fatais-ao-usar-um-gerador-de-conteudo-com-ia-gratis-guia-de-compra-sem-est.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo Com IA Grátis"
   - "Estratégia Prévia"

@@ -2,7 +2,7 @@
 title: "Desvendando o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para infoprodutores exigentes"
 description: "Desvendando o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para infoprodutores exigentes"
 pubDate: "2026-12-28"
-heroImage: "/images/desvendando-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-para-infoprod.jpg"
+heroImage: "https://images.pexels.com/photos/5428834/pexels-photo-5428834.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "SEO"
   - "conteúdo com IA"

@@ -2,7 +2,7 @@
 title: "Por que o Gerador de Conteúdo Com IA Grátis dúvidas frequentes está mudando o mercado de infoprodutos?"
 description: "Descubra como o Gerador de Conteúdo com IA Grátis está revolucionando a criação de infoprodutos. Entenda os benefícios e desafios ao adotar esta tecnologia."
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-esta-mudando-o-me.jpg"
+heroImage: "https://images.pexels.com/photos/10981242/pexels-photo-10981242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "infoprodutos"

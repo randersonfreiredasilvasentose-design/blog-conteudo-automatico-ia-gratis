@@ -2,7 +2,7 @@
 title: "Checklist imperdível para tirar proveito do Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 description: "Checklist imperdível para tirar proveito do Gerador de Conteúdo Com IA Grátis dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-imperdivel-para-tirar-proveito-do-gerador-de-conteudo-com-ia-gratis-du.jpg"
+heroImage: "https://images.pexels.com/photos/6878176/pexels-photo-6878176.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo ia gratuito"
   - "maximizar uso texto inteligência artificial"

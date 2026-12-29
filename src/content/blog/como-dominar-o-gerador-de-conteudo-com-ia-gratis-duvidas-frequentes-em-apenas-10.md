@@ -2,7 +2,7 @@
 title: "Como dominar o Gerador de Conteúdo Com IA Grátis dúvidas frequentes em apenas 10 minutos por dia"
 description: "Descubra como otimizar seu tempo e aumentar sua produtividade com o Gerador de Conteúdo Com IA Grátis. Aprenda a dominar as principais funcionalidades em apenas 10 minutos por dia."
 pubDate: "2026-12-28"
-heroImage: "/images/como-dominar-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-em-apenas-10.jpg"
+heroImage: "https://images.pexels.com/photos/12581691/pexels-photo-12581691.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "inteligência artificial no marketing digital"

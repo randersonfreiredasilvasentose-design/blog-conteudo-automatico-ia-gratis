@@ -2,7 +2,7 @@
 title: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis dúvidas frequentes no seu negócio digital"
 description: "Erros fatais ao usar um Gerador de Conteúdo Com IA Grátis dúvidas frequentes no seu negócio digital"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-fatais-ao-usar-um-gerador-de-conteudo-com-ia-gratis-duvidas-frequentes-no-.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo gratuitos"
   - "IA no marketing digital"

@@ -2,7 +2,7 @@
 title: "Guia definitivo resolvendo o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para iniciantes"
 description: "Guia definitivo resolvendo o Gerador de Conteúdo Com IA Grátis dúvidas frequentes para iniciantes"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-resolvendo-o-gerador-de-conteudo-com-ia-gratis-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/15635246/pexels-photo-15635246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradoresDeConteúdoIA"
   - "SEOParaBlogueiros"
