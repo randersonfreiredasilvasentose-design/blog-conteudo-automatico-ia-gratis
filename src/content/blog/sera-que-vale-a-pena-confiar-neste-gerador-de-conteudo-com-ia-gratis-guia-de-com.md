@@ -2,7 +2,7 @@
 title: "Será que vale a pena confiar neste Gerador de Conteúdo Com IA Grátis guia de compra em 2024?"
 description: "Será que vale a pena confiar neste Gerador de Conteúdo Com IA Grátis guia de compra em 2024?"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-vale-a-pena-confiar-neste-gerador-de-conteudo-com-ia-gratis-guia-de-com.jpg"
+heroImage: "https://images.pexels.com/photos/16461434/pexels-photo-16461434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA gratuita"

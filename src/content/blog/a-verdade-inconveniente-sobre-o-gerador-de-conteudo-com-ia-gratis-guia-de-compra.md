@@ -2,7 +2,7 @@
 title: "A verdade inconveniente sobre o Gerador de Conteúdo Com IA Grátis guia de compra que ninguém ousa falar"
 description: "Descubra os segredos por trás dos geradores de conteúdo com IA gratuitos e saiba como escolher o melhor para suas necessidades."
 pubDate: "2026-12-29"
-heroImage: "/images/a-verdade-inconveniente-sobre-o-gerador-de-conteudo-com-ia-gratis-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "SEO"

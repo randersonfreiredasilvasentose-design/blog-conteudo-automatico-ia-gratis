@@ -2,7 +2,7 @@
 title: "Passo a passo para dominar o Gerador de Conteúdo Com IA Grátis guia de compra sem complicações"
 description: "Descubra o melhor gerador de conteúdo com IA grátis e aprenda como escolher o mais adequado para suas necessidades. Passo a passo completo sem complicações."
 pubDate: "2026-12-29"
-heroImage: "/images/passo-a-passo-para-dominar-o-gerador-de-conteudo-com-ia-gratis-guia-de-compra-se.jpg"
+heroImage: "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo IA"
   - "Ferramentas Gratuitas AI"

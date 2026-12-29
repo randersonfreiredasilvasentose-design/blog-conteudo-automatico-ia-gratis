@@ -2,7 +2,7 @@
 title: "Manutenção de Gerador de Conteúdo Com IA Grátis erros comuns: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Gerador de Conteúdo Com IA Grátis erros comuns: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-29"
-heroImage: "/images/manutencao-de-gerador-de-conteudo-com-ia-gratis-erros-comuns-cuidados-simples-qu.jpg"
+heroImage: "https://images.pexels.com/photos/17502664/pexels-photo-17502664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção gratuita"
   - "geradores de conteúdo IA"

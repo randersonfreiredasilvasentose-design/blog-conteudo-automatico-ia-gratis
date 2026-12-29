@@ -2,7 +2,7 @@
 title: "Como escolher o melhor Gerador de Conteúdo Com IA Grátis guia de compra em menos de 10 minutos"
 description: "Como escolher o melhor Gerador de Conteúdo Com IA Grátis guia de compra em menos de 10 minutos"
 pubDate: "2026-12-29"
-heroImage: "/images/como-escolher-o-melhor-gerador-de-conteudo-com-ia-gratis-guia-de-compra-em-menos.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas gratuitas SEO"

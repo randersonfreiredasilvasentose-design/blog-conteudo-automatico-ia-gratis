@@ -2,7 +2,7 @@
 title: "Otimizando conversões através do Gerador de Conteúdo Com IA Grátis guia de compra analisado hoje"
 description: "Otimizando conversões através do Gerador de Conteúdo Com IA Grátis guia de compra analisado hoje"
 pubDate: "2026-12-29"
-heroImage: "/images/otimizando-conversoes-atraves-do-gerador-de-conteudo-com-ia-gratis-guia-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "SEO"

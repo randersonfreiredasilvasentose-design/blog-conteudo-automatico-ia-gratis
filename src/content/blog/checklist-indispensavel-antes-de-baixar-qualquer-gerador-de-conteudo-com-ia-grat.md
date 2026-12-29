@@ -2,7 +2,7 @@
 title: "Checklist indispensável antes de baixar qualquer Gerador de Conteúdo Com IA Grátis guia de compra"
 description: "Checklist indispensável antes de baixar qualquer Gerador de Conteúdo Com IA Grátis guia de compra"
 pubDate: "2026-12-29"
-heroImage: "/images/checklist-indispensavel-antes-de-baixar-qualquer-gerador-de-conteudo-com-ia-grat.jpg"
+heroImage: "https://images.pexels.com/photos/41389956/pexels-photo-41389956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo"
   - "IA gratuita"

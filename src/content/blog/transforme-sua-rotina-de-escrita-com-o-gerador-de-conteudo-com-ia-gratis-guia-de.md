@@ -2,7 +2,7 @@
 title: "Transforme sua rotina de escrita com o Gerador de Conteúdo Com IA Grátis guia de compra recomendado"
 description: "Transforme sua rotina de escrita com o Gerador de Conteúdo Com IA Grátis guia de compra recomendado"
 pubDate: "2026-12-29"
-heroImage: "/images/transforme-sua-rotina-de-escrita-com-o-gerador-de-conteudo-com-ia-gratis-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/7679733/pexels-photo-7679733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "produtividade na escrita digital"

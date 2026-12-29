@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 7 Opções de Gerador de Conteúdo Com IA Grátis erros comuns Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 7 Opções de Gerador de Conteúdo Com IA Grátis erros comuns Que Valem Cada Centavo"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-custo-beneficio-7-opcoes-de-gerador-de-conteudo-com-ia-gratis-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/41390002/pexels-photo-41390002.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "ferramentas de SEO"

@@ -2,7 +2,7 @@
 title: "Segredos ocultos no Gerador de Conteúdo Com IA Grátis guia de compra que os gurus não revelam"
 description: "Segredos ocultos no Gerador de Conteúdo Com IA Grátis guia de compra que os gurus não revelam"
 pubDate: "2026-12-29"
-heroImage: "/images/segredos-ocultos-no-gerador-de-conteudo-com-ia-gratis-guia-de-compra-que-os-guru.jpg"
+heroImage: "https://images.pexels.com/photos/6605437/pexels-photo-6605437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "conteúdo digital"

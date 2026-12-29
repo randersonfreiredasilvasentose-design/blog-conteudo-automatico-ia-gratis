@@ -2,7 +2,7 @@
 title: "Desvendando o algoritmo por trás do Gerador de Conteúdo Com IA Grátis guia de compra mais famoso"
 description: "Desvendando o algoritmo por trás do Gerador de Conteúdo Com IA Grátis guia de compra mais famoso"
 pubDate: "2026-12-29"
-heroImage: "/images/desvendando-o-algoritmo-por-tras-do-gerador-de-conteudo-com-ia-gratis-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/41389987/pexels-photo-41389987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA grátis"
   - "algoritmo de IA"

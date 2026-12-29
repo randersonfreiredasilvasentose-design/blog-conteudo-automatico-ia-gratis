@@ -2,7 +2,7 @@
 title: "Estratégias avançadas utilizando o Gerador de Conteúdo Com IA Grátis guia de compra para escalar seu negócio"
 description: "Estratégias avançadas utilizando o Gerador de Conteúdo Com IA Grátis guia de compra para escalar seu negócio"
 pubDate: "2026-12-29"
-heroImage: "/images/estrategias-avancadas-utilizando-o-gerador-de-conteudo-com-ia-gratis-guia-de-com.jpg"
+heroImage: "https://images.pexels.com/photos/8438952/pexels-photo-8438952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerenciamento-de-conteudo"
   - "inteligencia-artificial-gratis"

@@ -2,7 +2,7 @@
 title: "Guia prático: implementando o Gerador de Conteúdo Com IA Grátis guia de compra no seu fluxo de infoprodutos"
 description: "Guia prático: implementando o Gerador de Conteúdo Com IA Grátis guia de compra no seu fluxo de infoprodutos"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-pratico-implementando-o-gerador-de-conteudo-com-ia-gratis-guia-de-compra-no.jpg"
+heroImage: "https://images.pexels.com/photos/23436817/pexels-photo-23436817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA grátis"

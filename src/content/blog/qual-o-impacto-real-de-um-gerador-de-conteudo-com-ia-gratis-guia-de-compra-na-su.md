@@ -2,7 +2,7 @@
 title: "Qual o impacto real de um Gerador de Conteúdo Com IA Grátis guia de compra na sua produção diária?"
 description: "Qual o impacto real de um Gerador de Conteúdo Com IA Grátis guia de compra na sua produção diária?"
 pubDate: "2026-12-29"
-heroImage: "/images/qual-o-impacto-real-de-um-gerador-de-conteudo-com-ia-gratis-guia-de-compra-na-su.jpg"
+heroImage: "https://images.pexels.com/photos/19867470/pexels-photo-19867470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo"
   - "IA no Marketing Digital"
