@@ -2,7 +2,7 @@
 title: "Testei Gerador de Conteúdo Com IA Grátis erros comuns por 30 Dias: O Que Realmente Importa"
 description: "Testei Gerador de Conteúdo Com IA Grátis erros comuns por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-29"
-heroImage: "/images/testei-gerador-de-conteudo-com-ia-gratis-erros-comuns-por-30-dias-o-que-realment.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "geradores de conteúdo com IA"
   - "SEO para escritores"

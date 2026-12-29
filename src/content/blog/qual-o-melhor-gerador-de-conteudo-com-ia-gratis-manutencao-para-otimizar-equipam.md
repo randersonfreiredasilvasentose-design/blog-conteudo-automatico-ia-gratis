@@ -2,7 +2,7 @@
 title: "Qual o melhor Gerador de Conteúdo Com IA Grátis manutenção para otimizar equipamentos de infoprodutos?"
 description: "Descubra o melhor gerador de conteúdo com IA gratuito para otimização de infoprodutos. Analisamos os principais players do mercado e destacamos as opções econômicas e premium."
 pubDate: "2026-12-29"
-heroImage: "/images/qual-o-melhor-gerador-de-conteudo-com-ia-gratis-manutencao-para-otimizar-equipam.jpg"
+heroImage: "https://images.pexels.com/photos/38033523/pexels-photo-38033523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "qual"
   - "melhor"

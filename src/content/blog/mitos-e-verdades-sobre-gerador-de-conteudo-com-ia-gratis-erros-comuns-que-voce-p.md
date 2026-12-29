@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis erros comuns que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Gerador de Conteúdo Com IA Grátis erros comuns que Você Precisa Saber"
 pubDate: "2026-12-29"
-heroImage: "/images/mitos-e-verdades-sobre-gerador-de-conteudo-com-ia-gratis-erros-comuns-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/30875540/pexels-photo-30875540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "Gerador gratuito"

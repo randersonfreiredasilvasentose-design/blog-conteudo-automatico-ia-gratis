@@ -2,7 +2,7 @@
 title: "Será que vale a pena depender de um Gerador de Conteúdo Com IA Grátis manutenção na infraestrutura?"
 description: "Será que vale a pena depender de um Gerador de Conteúdo Com IA Grátis manutenção na infraestrutura?"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-vale-a-pena-depender-de-um-gerador-de-conteudo-com-ia-gratis-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/5693845/pexels-photo-5693845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdos com IA"
   - "ferramenta gratuita"

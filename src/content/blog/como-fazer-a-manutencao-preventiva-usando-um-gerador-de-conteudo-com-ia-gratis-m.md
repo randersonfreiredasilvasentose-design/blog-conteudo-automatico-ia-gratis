@@ -2,7 +2,7 @@
 title: "Como fazer a manutenção preventiva usando um Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Descubra como utilizar um gerador de conteúdo com IA gratuitamente para melhorar sua manutenção preventiva e aumentar a eficiência operacional do seu negócio."
 pubDate: "2026-12-29"
-heroImage: "/images/como-fazer-a-manutencao-preventiva-usando-um-gerador-de-conteudo-com-ia-gratis-m.jpg"
+heroImage: "https://images.pexels.com/photos/32588540/pexels-photo-32588540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "manutencao-preventiva-industrial"

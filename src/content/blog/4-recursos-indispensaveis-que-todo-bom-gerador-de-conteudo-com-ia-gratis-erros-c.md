@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom Gerador de Conteúdo Com IA Grátis erros comuns Precisa Ter"
 description: "4 Recursos Indispensáveis que Todo Bom Gerador de Conteúdo Com IA Grátis erros comuns Precisa Ter"
 pubDate: "2026-12-29"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-gerador-de-conteudo-com-ia-gratis-erros-c.jpg"
+heroImage: "https://images.pexels.com/photos/41390014/pexels-photo-41390014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Geradores de Conteúdo AI"
   - "SEO"

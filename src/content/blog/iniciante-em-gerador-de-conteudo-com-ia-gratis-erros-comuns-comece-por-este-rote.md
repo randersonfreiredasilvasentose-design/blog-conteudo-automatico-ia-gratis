@@ -2,7 +2,7 @@
 title: "Iniciante em Gerador de Conteúdo Com IA Grátis erros comuns? Comece por Este Roteiro Simples"
 description: "Iniciante em Gerador de Conteúdo Com IA Grátis erros comuns? Comece por Este Roteiro Simples"
 pubDate: "2026-12-29"
-heroImage: "/images/iniciante-em-gerador-de-conteudo-com-ia-gratis-erros-comuns-comece-por-este-rote.jpg"
+heroImage: "https://images.pexels.com/photos/41390014/pexels-photo-41390014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo-ia-grátis"
   - "otimização-seo"

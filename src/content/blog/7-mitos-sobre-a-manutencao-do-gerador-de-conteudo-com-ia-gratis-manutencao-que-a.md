@@ -2,7 +2,7 @@
 title: "7 mitos sobre a manutenção do Gerador de Conteúdo Com IA Grátis manutenção que atrapalham seus ganhos"
 description: "7 mitos sobre a manutenção do Gerador de Conteúdo Com IA Grátis manutenção que atrapalham seus ganhos"
 pubDate: "2026-12-29"
-heroImage: "/images/7-mitos-sobre-a-manutencao-do-gerador-de-conteudo-com-ia-gratis-manutencao-que-a.jpg"
+heroImage: "https://images.pexels.com/photos/633860/machine-mill-industry-steam-633860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA"
   - "manutenção gratuita"

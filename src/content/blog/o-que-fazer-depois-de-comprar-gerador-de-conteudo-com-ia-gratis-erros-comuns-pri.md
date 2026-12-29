@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Gerador de Conteúdo Com IA Grátis erros comuns: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Gerador de Conteúdo Com IA Grátis erros comuns: Primeiros Ajustes"
 pubDate: "2026-12-29"
-heroImage: "/images/o-que-fazer-depois-de-comprar-gerador-de-conteudo-com-ia-gratis-erros-comuns-pri.jpg"
+heroImage: "https://images.pexels.com/photos/41390017/pexels-photo-41390017.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradorIA"
   - "ConteúdoGratuito"

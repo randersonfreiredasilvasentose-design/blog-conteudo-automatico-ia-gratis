@@ -2,7 +2,7 @@
 title: "Erros críticos que você comete ao realizar a manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Erros críticos que você comete ao realizar a manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/erros-criticos-que-voce-comete-ao-realizar-a-manutencao-com-gerador-de-conteudo-.jpg"
+heroImage: "https://images.pexels.com/photos/32588549/pexels-photo-32588549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "manutenção-de-ferramentas-digital"

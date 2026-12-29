@@ -2,7 +2,7 @@
 title: "Quanto Custa Gerador de Conteúdo Com IA Grátis erros comuns Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Gerador de Conteúdo Com IA Grátis erros comuns Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-29"
-heroImage: "/images/quanto-custa-gerador-de-conteudo-com-ia-gratis-erros-comuns-hoje-e-onde-encontra.jpg"
+heroImage: "https://images.pexels.com/photos/35420349/pexels-photo-35420349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "IA"
   - "Gerador de Conteúdo"

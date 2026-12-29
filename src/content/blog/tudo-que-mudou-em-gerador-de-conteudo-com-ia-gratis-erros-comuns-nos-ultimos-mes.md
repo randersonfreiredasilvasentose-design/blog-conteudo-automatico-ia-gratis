@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Gerador de Conteúdo Com IA Grátis erros comuns Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Gerador de Conteúdo Com IA Grátis erros comuns Nos Últimos Meses [2026]"
 pubDate: "2026-12-29"
-heroImage: "/images/tudo-que-mudou-em-gerador-de-conteudo-com-ia-gratis-erros-comuns-nos-ultimos-mes.jpg"
+heroImage: "https://images.pexels.com/photos/15863103/pexels-photo-15863103.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo ia gratuito"
   - "erro comum"

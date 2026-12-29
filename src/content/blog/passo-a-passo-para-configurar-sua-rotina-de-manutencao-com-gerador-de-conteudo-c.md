@@ -2,7 +2,7 @@
 title: "Passo a passo para configurar sua rotina de manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Passo a passo para configurar sua rotina de manutenção com Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/passo-a-passo-para-configurar-sua-rotina-de-manutencao-com-gerador-de-conteudo-c.jpg"
+heroImage: "https://images.pexels.com/photos/6692358/pexels-photo-6692358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo IA"
   - "SEO"

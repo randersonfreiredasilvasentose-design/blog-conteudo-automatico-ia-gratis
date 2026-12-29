@@ -2,7 +2,7 @@
 title: "Descubra o segredo oculto na manutenção automatizada por Gerador de Conteúdo Com IA Grátis manutenção"
 description: "Descubra o segredo oculto na manutenção automatizada por Gerador de Conteúdo Com IA Grátis manutenção"
 pubDate: "2026-12-29"
-heroImage: "/images/descubra-o-segredo-oculto-na-manutencao-automatizada-por-gerador-de-conteudo-com.jpg"
+heroImage: "https://images.pexels.com/photos/40644997/pexels-photo-40644997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao automática"
   - "gerenciamento web automatizado"
