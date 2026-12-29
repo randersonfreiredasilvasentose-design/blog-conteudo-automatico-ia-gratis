@@ -2,7 +2,7 @@
 title: "Tudo o Que Ninguém Te Conta Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Tudo o Que Ninguém Te Conta Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/tudo-o-que-ninguem-te-conta-sobre-o-gerador-de-conteudo-com-ia-gratis-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/41389992/pexels-photo-41389992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Gerador de Conteúdo com IA grátis"
   - "escritores amadores"

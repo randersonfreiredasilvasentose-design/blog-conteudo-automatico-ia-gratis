@@ -2,7 +2,7 @@
 title: "Será Que o Gerador de Conteúdo Com IA Grátis melhores marcas Realmente Funciona para Iniciantes?"
 description: "Será Que o Gerador de Conteúdo Com IA Grátis melhores marcas Realmente Funciona para Iniciantes?"
 pubDate: "2026-12-29"
-heroImage: "/images/sera-que-o-gerador-de-conteudo-com-ia-gratis-melhores-marcas-realmente-funciona-.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sera"
   - "gerador"

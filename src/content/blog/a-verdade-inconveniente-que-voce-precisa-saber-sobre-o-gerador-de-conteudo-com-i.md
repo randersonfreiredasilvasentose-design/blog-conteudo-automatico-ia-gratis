@@ -2,7 +2,7 @@
 title: "A Verdade Inconveniente Que Você Precisa Saber Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "A Verdade Inconveniente Que Você Precisa Saber Sobre o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/a-verdade-inconveniente-que-voce-precisa-saber-sobre-o-gerador-de-conteudo-com-i.jpg"
+heroImage: "https://images.pexels.com/photos/30945290/pexels-photo-30945290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "SEO gratuito"

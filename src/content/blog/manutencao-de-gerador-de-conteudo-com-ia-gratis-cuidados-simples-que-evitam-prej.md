@@ -2,7 +2,7 @@
 title: "Manutenção de Gerador de Conteúdo Com IA Grátis: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Gerador de Conteúdo Com IA Grátis: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-29"
-heroImage: "/images/manutencao-de-gerador-de-conteudo-com-ia-gratis-cuidados-simples-que-evitam-prej.jpg"
+heroImage: "https://images.pexels.com/photos/40973227/pexels-photo-40973227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção"
   - "conteúdosIA"

@@ -2,7 +2,7 @@
 title: "Batalha de Gigantes: Testando o Gerador de Conteúdo Com IA Grátis melhores marcas Frente a Frente"
 description: "Batalha de Gigantes: Testando o Gerador de Conteúdo Com IA Grátis melhores marcas Frente a Frente"
 pubDate: "2026-12-29"
-heroImage: "/images/batalha-de-gigantes-testando-o-gerador-de-conteudo-com-ia-gratis-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/12565202/pexels-photo-12565202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo"
   - "IA-gratuita"

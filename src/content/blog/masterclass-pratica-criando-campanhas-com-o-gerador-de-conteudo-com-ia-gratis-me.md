@@ -2,7 +2,7 @@
 title: "Masterclass Prática: Criando Campanhas com o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Masterclass Prática: Criando Campanhas com o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/masterclass-pratica-criando-campanhas-com-o-gerador-de-conteudo-com-ia-gratis-me.jpg"
+heroImage: "https://images.pexels.com/photos/29708239/pexels-photo-29708239.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com ia gratuito"
   - "copy.ai"

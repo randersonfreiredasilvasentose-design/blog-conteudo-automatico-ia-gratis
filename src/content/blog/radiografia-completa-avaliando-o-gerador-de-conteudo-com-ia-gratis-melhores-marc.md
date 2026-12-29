@@ -2,7 +2,7 @@
 title: "Radiografia Completa: Avaliando o Gerador de Conteúdo Com IA Grátis melhores marcas Sob Pressão"
 description: "Radiografia Completa: Avaliando o Gerador de Conteúdo Com IA Grátis melhores marcas Sob Pressão"
 pubDate: "2026-12-29"
-heroImage: "/images/radiografia-completa-avaliando-o-gerador-de-conteudo-com-ia-gratis-melhores-marc.jpg"
+heroImage: "https://images.pexels.com/photos/5722159/pexels-photo-5722159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo IA"
   - "ferramenta grátis SEO"

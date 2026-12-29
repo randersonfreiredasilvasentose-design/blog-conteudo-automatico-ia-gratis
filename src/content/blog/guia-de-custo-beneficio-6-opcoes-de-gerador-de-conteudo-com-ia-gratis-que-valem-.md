@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Gerador de Conteúdo Com IA Grátis Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Gerador de Conteúdo Com IA Grátis Que Valem Cada Centavo"
 pubDate: "2026-12-29"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-gerador-de-conteudo-com-ia-gratis-que-valem-.jpg"
+heroImage: "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA gratuito"
   - "ferramentas SEO gratuitas"

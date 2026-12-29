@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Gerador de Conteúdo Com IA Grátis Respondidas por Especialistas"
 pubDate: "2026-12-29"
-heroImage: "/images/perguntas-frequentes-sobre-gerador-de-conteudo-com-ia-gratis-respondidas-por-esp.jpg"
+heroImage: "https://images.pexels.com/photos/41561595/pexels-photo-41561595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "GeradoresDeConteúdoIAGratuitos"
   - "SEOMarketingDigital"

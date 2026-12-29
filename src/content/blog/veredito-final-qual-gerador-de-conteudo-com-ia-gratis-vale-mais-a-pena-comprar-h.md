@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Gerador de Conteúdo Com IA Grátis Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Gerador de Conteúdo Com IA Grátis Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-29"
-heroImage: "/images/veredito-final-qual-gerador-de-conteudo-com-ia-gratis-vale-mais-a-pena-comprar-h.jpg"
+heroImage: "https://images.pexels.com/photos/41389974/pexels-photo-41389974.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador conteúdo IA"
   - "ferramenta escrever artigos"

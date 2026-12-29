@@ -2,7 +2,7 @@
 title: "Testei Gerador de Conteúdo Com IA Grátis por 30 Dias: O Que Realmente Importa"
 description: "Testei Gerador de Conteúdo Com IA Grátis por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-29"
-heroImage: "/images/testei-gerador-de-conteudo-com-ia-gratis-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador-de-conteúdo-ia-grátis"
   - "marketing-de-conteúdo"

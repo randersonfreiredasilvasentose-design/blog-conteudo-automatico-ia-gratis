@@ -2,7 +2,7 @@
 title: "Transforme Seu Fluxo de Trabalho com o Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "Transforme Seu Fluxo de Trabalho com o Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/transforme-seu-fluxo-de-trabalho-com-o-gerador-de-conteudo-com-ia-gratis-melhore.jpg"
+heroImage: "https://images.pexels.com/photos/39351223/pexels-photo-39351223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo"
   - "IA grátis"

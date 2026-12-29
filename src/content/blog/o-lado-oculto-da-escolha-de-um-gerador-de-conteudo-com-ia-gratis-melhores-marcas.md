@@ -2,7 +2,7 @@
 title: "O Lado Oculto da Escolha de um Gerador de Conteúdo Com IA Grátis melhores marcas"
 description: "O Lado Oculto da Escolha de um Gerador de Conteúdo Com IA Grátis melhores marcas"
 pubDate: "2026-12-29"
-heroImage: "/images/o-lado-oculto-da-escolha-de-um-gerador-de-conteudo-com-ia-gratis-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/4578660/pexels-photo-4578660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gerador de conteúdo com IA"
   - "escrita automática"
