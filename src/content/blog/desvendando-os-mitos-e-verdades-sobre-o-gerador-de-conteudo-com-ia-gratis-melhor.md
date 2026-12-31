@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo IA gratuito"
   - "escrita criativa"
   - "otimização do tempo"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 [Melhore sua escrita e otimize seu tempo com um gerador de conteúdo IA gratuito. Descubra os mitos mais comuns sobre essas ferramentas e saiba como escolher a melhor opção para você.]

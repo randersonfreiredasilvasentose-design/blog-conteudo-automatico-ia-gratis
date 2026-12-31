@@ -7,6 +7,7 @@ tags:
   - "Geradores de Conteúdo"
   - "Inteligência Artificial (IA)"
   - "SEO para Blogs"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Erros Comuns ao Utilizar Geradores de Conteúdo com IA Gratuitos e Como Evitar

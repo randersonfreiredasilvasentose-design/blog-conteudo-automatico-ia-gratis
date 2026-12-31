@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo com IA"
   - "marketing digital"
   - "SEO"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Gerador de Conteúdo com IA Gratuito: Guia Definitivo para uma Decisão Informada

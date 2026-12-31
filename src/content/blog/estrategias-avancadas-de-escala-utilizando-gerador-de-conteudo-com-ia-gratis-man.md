@@ -7,6 +7,7 @@ tags:
   - "gerador-de-conteudo-ia-gratis-manutencao"
   - "otimizacao-de-conteudo"
   - "escalabilidade-em-seo"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 ### Introdução ao Gerenciamento Eficiente de Conteúdo

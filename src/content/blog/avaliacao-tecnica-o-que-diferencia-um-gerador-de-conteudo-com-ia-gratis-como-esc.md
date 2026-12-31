@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/8439070/pexels-photo-8439070.jpeg?a
 tags:
   - "gerador de conteúdo com IA"
   - "ferramentas gratuitas vs profissionais"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Criei um artigo longo e rico sobre como escolher entre geradores de conteúdo com IA gratuitos e profissionais. Aqui está o início do texto:

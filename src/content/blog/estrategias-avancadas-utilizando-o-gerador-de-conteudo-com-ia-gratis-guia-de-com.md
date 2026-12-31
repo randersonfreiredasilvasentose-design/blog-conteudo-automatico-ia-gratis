@@ -7,6 +7,7 @@ tags:
   - "gerenciamento-de-conteudo"
   - "inteligencia-artificial-gratis"
   - "escalabilidade-empresarial"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Estratégias avançadas utilizando o Gerador de Conteúdo com IA Grátis para escalar seu negócio

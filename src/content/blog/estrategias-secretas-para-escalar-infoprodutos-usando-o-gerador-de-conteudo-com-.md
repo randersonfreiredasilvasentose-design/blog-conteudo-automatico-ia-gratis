@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo IA gratuito"
   - "infoprodutos"
   - "marketing digital"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Estratégias Secretas para Escalar Infoprodutos Usando o Gerador de Conteúdo Com IA Grátis Melhores Marcas

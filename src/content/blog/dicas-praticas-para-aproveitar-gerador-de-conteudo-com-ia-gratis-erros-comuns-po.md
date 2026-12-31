@@ -7,6 +7,7 @@ tags:
   - "gerador conteúdo"
   - "ia escrita"
   - "otimizar fluxo trabalho"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 ## Introdução

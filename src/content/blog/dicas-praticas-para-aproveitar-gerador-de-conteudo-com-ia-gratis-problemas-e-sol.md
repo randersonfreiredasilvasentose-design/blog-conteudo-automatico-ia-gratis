@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/34804017/pexels-photo-34804017.jpeg
 tags:
   - "gerador-de-conteudo-ia-gratis"
   - "inteligencia-artificial-marketing-digital"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Dicas Práticas para Aproveitar um Gerador de Conteúdo Com IA Grátis por Muito Mais Tempo

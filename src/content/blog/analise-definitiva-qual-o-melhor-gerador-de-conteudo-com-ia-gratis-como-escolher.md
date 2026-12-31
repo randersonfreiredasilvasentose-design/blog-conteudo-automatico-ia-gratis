@@ -8,6 +8,7 @@ tags:
   - "IA gratuita"
   - "SEO"
   - "criatividade digital"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Optimizando seu Conteúdo com Geradores de IA Gratuitos

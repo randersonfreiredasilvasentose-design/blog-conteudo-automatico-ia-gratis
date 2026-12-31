@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo IA"
   - "economizar dinheiro na compra"
   - "opções gratuitas vs premium"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Como economizar na compra de um gerador de conteúdo com IA grátis e manter a qualidade

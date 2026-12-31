@@ -7,6 +7,7 @@ tags:
   - "analise"
   - "profunda"
   - "testei"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Testando Geradores de Conteúdo Com IA Grátis para Encontrar o Melhor Para Você

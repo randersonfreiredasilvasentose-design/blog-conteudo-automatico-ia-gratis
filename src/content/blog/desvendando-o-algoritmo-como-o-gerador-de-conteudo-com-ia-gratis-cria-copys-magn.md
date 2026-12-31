@@ -7,6 +7,7 @@ tags:
   - "IA para Marketing Digital"
   - "Geradores de Conteúdo Grátis"
   - "Criação de Copys Eficazes"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Desvendando o Algoritmo: Como o Gerador de Conteúdo Com IA Grátis Cria Copys Magnéticas

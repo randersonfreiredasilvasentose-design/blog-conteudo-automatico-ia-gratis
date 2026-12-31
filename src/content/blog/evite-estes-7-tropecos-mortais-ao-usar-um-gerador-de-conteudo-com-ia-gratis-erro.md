@@ -7,6 +7,7 @@ tags:
   - "gerador_de_conteudo_ia_gratis"
   - "seo_para_blogs_br"
   - "otimizacao_de_texto"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Evitando tropeços mortais ao usar um gerador de conteúdo com IA grátis

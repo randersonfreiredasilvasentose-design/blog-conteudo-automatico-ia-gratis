@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo"
   - "inteligência artificial"
   - "vendas online"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Como acelerar suas vendas respondendo às dúvidas frequentes com um Gerador de Conteúdo Com IA Grátis

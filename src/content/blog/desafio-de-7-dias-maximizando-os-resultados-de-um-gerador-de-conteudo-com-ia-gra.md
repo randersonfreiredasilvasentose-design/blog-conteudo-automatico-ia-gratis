@@ -7,6 +7,7 @@ tags:
   - "GeradorDeConteúdo"
   - "IAgrátis"
   - "GeraçãoAutomáticaDeTexto"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Desvendando o Poder dos Geradores de Conteúdo com IA Grátis e Maximizando Seus Resultados em 7 Dias

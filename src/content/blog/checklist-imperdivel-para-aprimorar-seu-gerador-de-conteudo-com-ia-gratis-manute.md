@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo com IA grátis"
   - "manutenção de ferramentas gratuitas"
   - "aprimoramento de inteligência artificial"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Optimizando seu Gerador de Conteúdo com IA Grátis: Checklist Essencial para Manutenção

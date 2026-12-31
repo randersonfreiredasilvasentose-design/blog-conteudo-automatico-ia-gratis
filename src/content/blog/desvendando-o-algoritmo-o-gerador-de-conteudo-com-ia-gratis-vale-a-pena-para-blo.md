@@ -7,6 +7,7 @@ tags:
   - "Gerador conteúdo IA gratuito"
   - "Blogueiro profissional"
   - "Conteúdo relevante"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Gerador de Conteúdo com IA Gratuita: É Tudo o Que Você Precisa Para Seus Blogs?

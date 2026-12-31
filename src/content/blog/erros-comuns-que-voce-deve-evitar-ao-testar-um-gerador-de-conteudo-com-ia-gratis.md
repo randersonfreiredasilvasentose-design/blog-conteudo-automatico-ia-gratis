@@ -7,6 +7,7 @@ tags:
   - "gerador de conteúdo com IA"
   - "inteligência artificial no marketing digital"
   - "redação automatizada"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 [Testando geradores de conteúdo com IA gratuitos? Não caia nesses armadilhas e economize tempo e esforço.]

@@ -8,6 +8,7 @@ tags:
   - "criação curso online"
   - "ferramenta educacional"
   - "conteúdo didático"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Criando Módulos de Curso Inteiros Usando Um Gerador de Conteúdo Com IA Grátis

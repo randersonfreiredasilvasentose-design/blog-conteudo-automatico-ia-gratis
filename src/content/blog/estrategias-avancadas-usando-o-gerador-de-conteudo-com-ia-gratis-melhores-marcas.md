@@ -7,6 +7,7 @@ tags:
   - "gerador-de-conteúdo-ia-grátis"
   - "estratégias-de-marketing-digital"
   - "crescimento-de-vendas"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Estratégias avançadas usando o Gerador de Conteúdo com IA Grátis para escalar vendas

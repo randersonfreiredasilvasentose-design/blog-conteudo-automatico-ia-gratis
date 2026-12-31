@@ -7,6 +7,7 @@ tags:
   - "Gerador de Conteúdo IA Grátis"
   - "Estratégias Avançadas"
   - "Infoprodutos"
+affiliateLink: "https://go.hotmart.com/G109136478D?src=blog-conteudo-ia-gratis"
 ---
 
 Estratégias avançadas usando o Gerador de Conteúdo Com IA Grátis para escalar infoprodutos
